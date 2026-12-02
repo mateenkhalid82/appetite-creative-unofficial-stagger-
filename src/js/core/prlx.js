@@ -1,4 +1,4 @@
-// Scroll-driven animation engine, port of the live site's `.prlx` system (functions ut/gt/bt/wt/St in common.js).
+// Scroll-driven animation engine: the `.prlx` system.
 // Each `.prlx` element gets a progress r (0..1) between data-begin and data-end, measured on itself or on
 // another element (data-someonesborders / data-parentborders). See the case study, section 5.4.
 import { PathPaint } from './pathPaint.js';
@@ -13,7 +13,7 @@ let orientation = 'landscape';
 let getDirection = () => 'none';
 const hooks = { enter: [], leave: [] };
 
-// "20%" -> [20,'%'], "15px" -> [15,'px'] ... like xt() on the live site
+// "20%" -> [20,'%'], "15px" -> [15,'px'] ...
 const parseUnit = (s) => {
   s = `${s}`;
   for (const u of ['%', 'px', 'vh', 'vw', 'em']) if (s.split(u).length > 1) return [parseFloat(s), u];

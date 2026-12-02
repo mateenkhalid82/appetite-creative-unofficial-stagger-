@@ -39,9 +39,9 @@ export class Navbar {
     this.fader = document.querySelector('.mainmenu-fader-layout');
     const cs = getComputedStyle(document.documentElement);
     this.WHITE = cs.getPropertyValue('--white').trim() || '#ffffff';
-    this.BROWN = cs.getPropertyValue('--brown').trim() || '#47220e';
-    this.BROWNBG = cs.getPropertyValue('--brown-bg').trim() || '#3b1a14';
-    this.PASTEL = cs.getPropertyValue('--pastel').trim() || '#ede8e6';
+    this.BROWN = cs.getPropertyValue('--brown').trim() || '#0c0b0c';
+    this.BROWNBG = cs.getPropertyValue('--brown-bg').trim() || '#141214';
+    this.PASTEL = cs.getPropertyValue('--pastel').trim() || '#f2f1ef';
     this.isOpen = false;
     this.introReady = false;
     this.running = [];

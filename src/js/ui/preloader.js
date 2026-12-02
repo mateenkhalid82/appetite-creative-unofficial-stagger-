@@ -1,14 +1,14 @@
-// Loader + the brown/orange/white swoosh. Port of $(), U() and Q() from common.js, same timings.
-// The live site swaps pages by AJAX behind the swoosh; here each page is a real page load (WordPress-friendly):
+// Loader + the ink/red/white swoosh.
+// Each page is a real page load (WordPress-friendly):
 // clicking an internal link plays the cover swoosh, then the next page opens covered and plays the reveal.
-// First page of a visit shows the running man; later pages show only the small % counter (live: `I` flag).
+// First page of a visit shows the running man; later pages show only the small % counter.
 import { animate } from 'animejs';
 import { BlobMorph, SHAPES, mina } from './blobMorph.js';
 
 const $ = (id) => document.getElementById(id);
 const layout = $('loaderLayout');
-const VISITED = 'ordix-visited';
-const P = 1400; // live: minimum transition time
+const VISITED = 'ac-visited';
+const P = 1400; // minimum transition time
 
 export const firstVisit = !document.documentElement.classList.contains(VISITED);
 

@@ -32,7 +32,7 @@
 .who-we-are-anchor { position: absolute; top: -5em; pointer-events: none; }
 .who-we-are-h3-tracker { position: absolute; top: 0; width: 100%; height: 10px; box-sizing: border-box; pointer-events: none; }
 .wa-block { position: relative; float: left; width: var(--w-x6); left: var(--lft-x2); padding-top: var(--block-padding-top); }
-.wa-photo { position: relative; float: right; width: var(--photo-width); height: var(--photo-height); overflow: hidden; border-radius: 1.9em; background: url(/img/ineta-photo.png) no-repeat; background-size: cover; }
+.wa-photo { position: relative; float: right; width: var(--photo-width); height: var(--photo-height); overflow: hidden; border-radius: 1.9em; background: url(/img/jenny-photo.jpg) no-repeat; background-size: cover; }
 .wa-name { position: absolute; color: var(--orange); bottom: 1em; left: 1.5em; }
 .wa-block h3 { position: absolute; color: var(--orange); top: 0; left: 0; font-size: 11.5em; line-height: 0.85; width: var(--w-x5); }
 .wa-block h3 .word { transform-origin: 50% 0%; overflow: unset; line-height: inherit; }
@@ -140,3 +140,7 @@
   .prefooter-guy { --height: calc(68dvh - 4em); }
   .prefooter-button-wrap { top: calc(68dvh - 4em); }
 }
+
+// Soft ink fade so the red name label stays readable on the photo
+.wa-photo::after { content: ''; position: absolute; inset: 55% 0 0 0; background: linear-gradient(to bottom, rgba(12, 11, 12, 0), rgba(12, 11, 12, 0.85)); pointer-events: none; }
+.wa-name { z-index: 1; }

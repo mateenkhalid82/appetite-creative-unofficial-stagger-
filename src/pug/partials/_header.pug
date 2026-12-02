@@ -1,6 +1,6 @@
-//- `act` marks the link to the current page (live: Y()); it gets pointer-events:none
+//- `act` marks the link to the current page; it gets pointer-events:none
 - const act = (href) => (href === path ? "act" : null)
-- const navItems = [['/#challenges', 'Logistics Challenges'], ['/#how-can-we-help', 'How can we help'], ['/#who-its-for', "Who it's for"], ['/#who-we-are', 'Who we are'], ['/#testimonials', 'Testimonials'], ['/contacts/', 'Contacts']]
+- const navItems = [['/#challenges', 'The Challenge'], ['/#how-can-we-help', 'What we do'], ['/#who-its-for', "Who it's for"], ['/#who-we-are', 'Who we are'], ['/#testimonials', 'Results'], ['/contacts/', 'Contacts']]
 
 .navi-lang
   .nl-echo#nlEcho
@@ -19,20 +19,16 @@
         .nl-lang-wrap
           ul.nl-lang-list.lang-lang
             li
-              a.cursor-pointer.poppins-extrabold(href=`/lv${path}` title='Latviski')
-                +pillParts('nl-lang', 'lv')
+              a.cursor-pointer.poppins-extrabold(href=`/es${path}` title='En español')
+                +pillParts('nl-lang', 'es')
             li.act
               a.poppins-extrabold(href=path title='In english')
                 +pillParts('nl-lang', 'en')
       .nl-logo
-        a.head-logo.cursor-pointer#head_logo(class=act('/') href='/' title='Ordix™ — We deliver logistics optimization')
+        a.head-logo.cursor-pointer#head_logo(class=act('/') href='/' title='Appetite Creative — Connected packaging studio')
           +logo
-        .logo-video-hover.invisible
-          video#logo-video(muted playsinline)
-            source(src='/video/logo-animation.mov' type='video/mp4; codecs="hvc1"')
-            source(src='/video/logo-animation.webm' type='video/webm')
-      a.nl-btn.nl-audit-btn.cursor-pointer.poppins-extrabold(class=act('/request-an-audit/') href='/request-an-audit/')
-        +pillParts('nl-audit', 'Request an audit')
+      a.nl-btn.nl-audit-btn.cursor-pointer.poppins-extrabold(class=act('/talk-to-us/') href='/talk-to-us/')
+        +pillParts('nl-audit', 'Talk to us')
     .nl-dropdown#nlDropdown(aria-hidden='true')
       ul.nl-nav-list
         each item in navItems

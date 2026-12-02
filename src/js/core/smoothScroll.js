@@ -1,4 +1,4 @@
-// Port of the live site's lerp scroller (class `mt` in common.js). Wheel/touch are intercepted and the
+// Lerp scroller. Wheel/touch are intercepted and the
 // page is moved with window.scrollTo each frame; `onFrame(y)` drives the scroll animations.
 export class SmoothScroll {
   constructor(onFrame) {

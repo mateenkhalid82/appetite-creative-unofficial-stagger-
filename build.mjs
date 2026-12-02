@@ -19,7 +19,7 @@ const html = () => {
   let data;
   try { data = loadData(); } catch (e) { return console.error(`data: ${e.message}`); }
   for (const f of PAGES()) {
-    // index.pug -> /index.html, contacts.pug -> /contacts/index.html (served as /contacts/, like the live URLs)
+    // index.pug -> /index.html, contacts.pug -> /contacts/index.html (served as /contacts/)
     const name = f.replace(/\.pug$/, '');
     const path = name === 'index' ? '/' : `/${name}/`;
     try {
@@ -48,12 +48,12 @@ assets();
 if (dev) {
   spawn('npx sass src/scss/main.scss:dist/css/style.css --no-source-map --watch', { stdio: 'inherit', shell: true });
   await (await esbuild.context({ ...js, sourcemap: true })).watch();
-  watch('src', { recursive: true }, (_, f = '') => (/\.(pug|json)$/.test(f) ? html() : ASSETS.some((d) => f.startsWith(d)) && assets()));
+  watch('src', { recursive: true }, (_, f) => (f ??= '', /\.(pug|json)$/.test(f) ? html() : ASSETS.some((d) => f.startsWith(d)) && assets()));
 
   const root = resolve('dist');
   const types = { html: 'text/html', css: 'text/css', js: 'text/javascript', map: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', avif: 'image/avif', webp: 'image/webp', webm: 'video/webm', mp4: 'video/mp4', mov: 'video/quicktime' };
   createServer((req, res) => {
-    // Stand-in for the live form endpoint (WordPress will replace it): log the request, answer like the live one
+    // Local stand-in for the form endpoint (WordPress will replace it): log the request and answer { success }
     if (req.method === 'POST' && req.url.startsWith('/ajax_contact_form.php')) {
       let body = '';
       req.on('data', (c) => (body += c));

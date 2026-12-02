@@ -1,4 +1,4 @@
-//- One connected section on the live site: Who We Are (sticky, words pop in) -> dark Testimonials panel
+//- One connected section: Who We Are (sticky, words pop in) -> dark Testimonials panel
 //- (rounded/scaled like "We optimize") -> prefooter guy video (plays scrolling down, resets scrolling up) -> big CTA.
 - const wa = data.home.whoWeAre
 - const ts = data.home.testimonials
@@ -32,7 +32,7 @@
   .prlx.testimonials-body#testimonials
     .prlx.testimonials-outer(data-enduptotop='true' data-end='70%' data-borderradiusfrom='0em' data-borderradius='5em' data-scale='0.98, 0.98, 1' data-reverse='true' data-portrait='false')
       .prlx.testimonials-outer-2(data-beginfrombottom='true' data-borderradiusfrom='0em' data-borderradius='5em' data-scale='0.98, 0.98, 1' data-someonesborders='.testimonials-outer' data-portrait='false')
-        //- `_prlx` = scaling switched off on the live site
+        //- `_prlx` = scaling switched off
         ._prlx.testimonials-wrap(data-enduptotop='true' data-end='70%' data-scale='1.0204, 1.0204, 1' data-reverse='true' data-someonesborders='.testimonials-outer' data-portrait='false')
           ._prlx.testimonials-wrap-2(data-beginfrombottom='true' data-scale='1.0204, 1.0204, 1' data-someonesborders='.testimonials-outer' data-portrait='false')
             h3.testimonials-h3.poppins-extrabold
@@ -65,7 +65,46 @@
       .prefooter-guy-tracker
 
   .prefooter-button-body.sub-section.section-pastel
+    //- Client names drifting by in the gap above the prefooter character (second copy makes the loop seamless)
+    .clients-strip(aria-label=data.home.clients.label)
+      p.clients-strip-label.instrument-serif-regular= data.home.clients.label
+      .clients-strip-viewport
+        .clients-strip-track
+          each copy in [0, 1]
+            ul.clients-strip-list(aria-hidden=copy ? 'true' : null)
+              each logo in data.home.clients.logos
+                //- Logos are tinted by CSS mask; wide wordmarks get a little less height so every mark has similar weight
+                - const h = (2.5 * Math.pow(logo.ratio, -0.4)).toFixed(2)
+                li
+                  span.clients-strip-logo(role='img' aria-label=logo.name style=`--logo: url(/img/logos/${logo.slug}.webp); height: ${h}em; width: ${(h * logo.ratio).toFixed(2)}em`)
+    //- Side dressing around the character: each piece springs in when scrolled to (prlx come-in), then floats
+    - const ps = data.home.prefooterSides
+    .prefooter-sides(aria-hidden='true')
+      .ps-item.ps-stat-1.prlx(data-begin='12%' data-recovery-comein='up' style='--d: 0s')
+        .ps-pop: .ps-float
+          .ps-stat
+            b.poppins-extrabold= ps.stats[0].value
+            p.poppins-extrabold= ps.stats[0].label
+            small.instrument-serif-regular= ps.stats[0].note
+      .ps-item.ps-pill-1.prlx(data-begin='12%' data-recovery-comein='up' style='--d: .12s')
+        .ps-pop: .ps-float: span.ps-pill.poppins-extrabold= ps.pills[0]
+      .ps-item.ps-pill-2.prlx(data-begin='12%' data-recovery-comein='up' style='--d: .22s')
+        .ps-pop: .ps-float: span.ps-pill.ps-pill-red.poppins-extrabold= ps.pills[1]
+      .ps-item.ps-line.prlx(data-begin='12%' data-recovery-comein='up' style='--d: .32s')
+        .ps-pop
+          p.instrument-serif-regular!= ps.line
+          svg.ps-arrow(viewBox='0 0 220 120' fill='none')
+            path(d='M6,20 C60,10 90,40 110,70 C125,92 150,104 200,100')
+            path(d='M182,86 L202,100 L184,114')
+      .ps-item.ps-art.prlx(data-begin='12%' data-recovery-comein='up' style='--d: .08s')
+        .ps-pop: .ps-float: img(src='/img/ill/side-pack.svg' alt='')
+      .ps-item.ps-stat-2.prlx(data-begin='12%' data-recovery-comein='up' style='--d: .2s')
+        .ps-pop: .ps-float
+          .ps-stat
+            b.poppins-extrabold= ps.stats[1].value
+            p.poppins-extrabold= ps.stats[1].label
+            small.instrument-serif-regular= ps.stats[1].note
     .prefooter-button
       .prefooter-button-wrap
         .button-guy
-        +cta('Request an audit', '/request-an-audit/')(class='prefooter-cta')
+        +cta('Talk to us', '/talk-to-us/')(class='prefooter-cta')

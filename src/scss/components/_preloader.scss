@@ -28,8 +28,8 @@ body.dataLoaded .loader-layout { pointer-events: none; }
 .lm-lt-progress2 { position: absolute; display: inline-block; color: var(--orange); font-size: 4em; right: -0.1em; }
 .preloader-allpages { position: absolute; width: 100%; height: 100%; left: 0; top: 0; }
 // Repeat visits (class set in <head> before first paint): small counter instead of the running man
-.ordix-visited #loaderFirstTimeLoad { display: none; }
-.ordix-visited #preloaderAllpages { opacity: 1; visibility: visible; }
+.ac-visited #loaderFirstTimeLoad { display: none; }
+.ac-visited #preloaderAllpages { opacity: 1; visibility: visible; }
 .lm-lt-anim { position: absolute; right: calc(var(--video-height) * -0.2); }
 .lm-video-container { position: relative; float: left; --video-correction-top: 0.4em; transform: translate3d(0, calc(-1 * var(--video-height) - var(--video-correction-top)), 0); }
 .lm-lt-anim video { position: relative; float: left; width: calc(var(--video-height) * 1.01626); height: var(--video-height); }

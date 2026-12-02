@@ -1,0 +1,33 @@
+extends _layout
+
+block title
+  title Talk to us
+
+block content
+  //- Form fields spring in on load in pairs (audit-anim, 0.11 s apart). js/ui/auditForm.js checks and sends it.
+  - const fields = [['text', 'audit_name', 'NAME', true], ['text', 'audit_surname', 'SURNAME', true], ['email', 'audit_email', 'EMAIL', true], ['tel', 'audit_phone', 'PHONE', true]]
+  .section-prlx.section-pastel.section-contacts-intro.section-r-a-u-intro
+    .section-wrap.section-with-standard-margins.section-r-a-u
+      .audit-form-block
+        h1.audit-form-title.audit-anim Talk to us
+        form.audit-form#formaAudit(action='' method='post' novalidate)
+          input(type='hidden' name='lang' value='')
+          .audit-form-grid
+            each f in fields
+              .form-field.audit-anim
+                input.audit-input(type=f[0] name=f[1] placeholder=f[2] aria-label=f[2] required)
+            .form-field.audit-input-full.audit-anim
+              input.audit-input.audit-input-full(type='text' name='audit_company' placeholder='COMPANY NAME' aria-label='Company name')
+            .form-field.audit-input-full.audit-anim
+              textarea.audit-input.audit-textarea.audit-input-full(name='audit_notes' placeholder='TELL US ABOUT YOUR PACK' aria-label='Tell us about your pack')
+          button.audit-submit-btn.audit-anim.poppins-extrabold.cursor-pointer#submitForm(type='button')
+            span.audit-submit-border
+            span.audit-submit-bg
+              span
+            .audit-submit-txt-wrap
+              span.audit-submit-txt
+                span(data-btn='SEND REQUEST') SEND REQUEST
+        .success-message
+          .sm-h.poppins-extrabold Your message has been sent
+          .sm-h2.poppins-extrabold We will get in touch with you shortly
+  include sections/_footer

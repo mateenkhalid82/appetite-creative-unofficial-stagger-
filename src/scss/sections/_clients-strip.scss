@@ -1,0 +1,26 @@
+// Client names marquee between the results panel and the prefooter character
+.clients-strip { position: relative; z-index: 2; padding-top: 3.2em; color: var(--brown); display: flex; align-items: center; gap: 1.5em; padding-left: var(--content-margins); }
+.clients-strip-label { flex: none; width: var(--w-x1); font-size: 1.15em; line-height: 1.05; opacity: 0.75; }
+.clients-strip-viewport {
+  flex: 1; min-width: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+}
+.clients-strip-track { display: flex; width: max-content; animation: clients-strip-drift 70s linear infinite; }
+.clients-strip-viewport:hover .clients-strip-track { animation-play-state: paused; }
+.clients-strip-list { display: flex; align-items: center; margin: 0; padding: 0; list-style: none; }
+.clients-strip-list li { display: flex; align-items: center; height: 3em; }
+// Single-colour logo painted through a mask: ink by default, signal red on hover
+.clients-strip-logo { display: block; flex: none; background-color: var(--brown); -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; transition: background-color 0.3s; }
+// the red square from the logo between names
+.clients-strip-list li::after { content: ''; width: 0.55em; height: 0.55em; margin: 0 1.8em; border-radius: 0.06em; background: var(--orange); flex: none; }
+.clients-strip-list li:hover .clients-strip-logo { background-color: var(--orange); }
+@keyframes clients-strip-drift { to { transform: translate3d(-50%, 0, 0); } }
+@media (prefers-reduced-motion: reduce) { .clients-strip-track { animation: none; } }
+@media (orientation: portrait) {
+  .clients-strip { padding-top: 2.4em; flex-direction: column; align-items: stretch; gap: 0.6em; padding-left: 0; }
+  // the character stands centre-stage on phones and would cover the label; the names speak for themselves
+  .clients-strip-label { display: none; }
+  .clients-strip-list li { font-size: 1.15em; }
+}

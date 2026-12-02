@@ -41,7 +41,7 @@ body.safari .logo-video-hover video { filter: contrast(1.45); }
 .nl-menu-btn { @include pill-hover('nl-menu'); }
 @media (pointer: fine) { .nl-menu-btn:hover .nl-menu-txt-wrap .nl-label > span { transform: translateY(-220%); } }
 
-// Language pill (LV)
+// Language pill (ES)
 .nl-lang-wrap { display: flex; align-items: center; }
 .nl-lang-list { display: flex; flex-direction: row; gap: 0.25vw; list-style: none; padding: 0; margin: 0; }
 .nl-lang-list li { display: inline-block; float: none; clear: none; position: static; width: auto; }
@@ -66,7 +66,7 @@ body.safari .logo-video-hover video { filter: contrast(1.45); }
 // Dropdown
 .nl-dropdown { height: 0; overflow: hidden; padding: 0 0.7vw; }
 .nl-nav-list { padding: 0; margin: 0; list-style: none; }
-.nl-nav-list li { border-top: 1px solid #462721; display: block; float: none; clear: both; width: auto; position: static; height: auto; opacity: 0; transform: translateY(-3vw); text-align: center; }
+.nl-nav-list li { border-top: 1px solid #ffffff24; display: block; float: none; clear: both; width: auto; position: static; height: auto; opacity: 0; transform: translateY(-3vw); text-align: center; }
 .nl-nav-list li a { position: relative; display: inline-block; text-align: center; padding: 0.85vw 0; color: var(--orange); text-transform: uppercase; font-size: 1.2em; line-height: 1.2; }
 .nl-navbar.nl-open .nl-nav-list { padding-bottom: 0.5vw; }
 

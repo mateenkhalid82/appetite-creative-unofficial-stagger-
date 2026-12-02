@@ -1,4 +1,4 @@
-// Boot order and timings mirror the live site (z/U/Q/Pt in common.js):
+// Boot order and timings:
 // loader counts .magic-preload media -> reveal (first visit +1100 ms, later pages at once): body.dataLoaded makes
 // the page's lines spring in -> +200 ms navbar visible, +240 ms cursor stops blinking
 // -> intro (first visit +1900 ms, later +800 ms): navbar widens, hero video plays, scroll unlocks.
@@ -29,7 +29,7 @@ logoVideo.navbar = navbar;
 interceptLinks(scroller);
 const form = document.getElementById('formaAudit');
 if (form) new AuditForm(form, document.getElementById('submitForm'), '/ajax_contact_form.php');
-window.ordix = { scroller, navbar, update, measure, blobs }; // console/debug handle (e.g. ordix.update(400))
+window.site = { scroller, navbar, update, measure, blobs }; // console/debug handle (e.g. site.update(400))
 
 (async () => {
   await loadAssets();

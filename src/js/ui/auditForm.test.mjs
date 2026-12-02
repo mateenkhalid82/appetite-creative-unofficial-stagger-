@@ -1,4 +1,4 @@
-// node src/js/ui/auditForm.test.mjs — the form's field rules (same as the live site's)
+// node src/js/ui/auditForm.test.mjs — the form's field rules
 import assert from 'node:assert/strict';
 import { fieldOk } from './auditForm.js';
 

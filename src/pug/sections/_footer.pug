@@ -9,12 +9,11 @@
       path(d=f.bg.portrait)
 
   .section-wrap.section-with-standard-margins.mp-footer-grid
-    img.magic-preload(src='/img/ordix-logo.svg' style='display: none;' alt='')
     .mpf-logo-wrap
-      a.mpf-logo.cursor-pointer(href='/' title='Ordix')
+      a.mpf-logo.cursor-pointer(href='/' title='Appetite Creative')
         +logo
-      //- Hidden on the live site too
-      +cta('Request an audit', '/request-an-audit/')(class='mpf-footer-cta' style='opacity: 0; pointer-events: none')
+      //- Kept hidden (layout placeholder)
+      +cta('Talk to us', '/talk-to-us/')(class='mpf-footer-cta' style='opacity: 0; pointer-events: none')
 
     .mpf-contacts
       h4.mpf-section-title.instrument-serif-regular Contacts
@@ -53,5 +52,9 @@
       .mpf-madeby
         | Made by
         br
-        a.cursor-pointer.mpf-link.underlined-link(href=f.madeBy.href target='_blank' rel='noopener') #{f.madeBy.label}#{' '}
-          +squiggle
+        //- No link when the credit has no website
+        if f.madeBy.href
+          a.cursor-pointer.mpf-link.underlined-link(href=f.madeBy.href target='_blank' rel='noopener') #{f.madeBy.label}#{' '}
+            +squiggle
+        else
+          span.mpf-link= f.madeBy.label

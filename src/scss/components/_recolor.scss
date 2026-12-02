@@ -1,0 +1,10 @@
+// The character art is raster (brown lines, orange fills). The #ac-map colour matrix in _layout.pug
+// re-inks it in the Appetite palette. !important: the original per-browser contrast filters must not win.
+.mp-hero-media video, .mp-hero-img,
+.we-optimize-h3 span video,
+.wndii-block video, .wndii-block img,
+.prefooter-guy video,
+.contacts-intro-block video,
+.lm-lt-anim video,
+.logo-video-hover video,
+.yoga, .button-guy { filter: url(#ac-map) !important; }

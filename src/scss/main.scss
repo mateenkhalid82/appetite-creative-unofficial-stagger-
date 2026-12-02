@@ -1,5 +1,5 @@
 // Order matters: vendor -> tokens -> base -> components -> layout -> sections (one partial per section, like WP template-parts)
-// Swiper's CSS loads first, as on the live site, so section rules (e.g. testimonial padding) win over `.swiper`.
+// Swiper's CSS loads first, so section rules (e.g. testimonial padding) win over `.swiper`.
 @use '../../node_modules/swiper/swiper-bundle.min';
 @use 'abstracts/tokens';
 @use 'base/base';
@@ -18,4 +18,8 @@
 @use 'sections/who-its-for';
 @use 'sections/internally';
 @use 'sections/prefooter';
+@use 'sections/clients-strip';
+@use 'sections/prefooter-sides';
 @use 'pages/inner';
+
+@use 'components/recolor';

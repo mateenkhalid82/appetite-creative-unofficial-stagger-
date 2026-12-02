@@ -6,12 +6,13 @@ html(lang='en')
     meta(charset='UTF-8')
     meta(name='viewport' content='width=device-width, initial-scale=1')
     block title
-      title Ordix™ — We deliver logistics optimization
+      title Appetite Creative — Connected packaging studio
     //- Repeat visits skip the first-visit runner (set before first paint; js/ui/preloader.js)
     script.
-      try { if (sessionStorage.getItem('ordix-visited')) document.documentElement.classList.add('ordix-visited'); } catch (e) {}
-    meta(name='description' content='Logistics optimization services that reduce costs and improve efficiency without disrupting operations. We identify hidden inefficiencies and turn them into measurable savings.')
-    meta(name='theme-color' content='#2f0610')
+      try { if (sessionStorage.getItem('ac-visited')) document.documentElement.classList.add('ac-visited'); } catch (e) {}
+    meta(name='description' content='Appetite Creative is a connected packaging studio in London, Dubai and Madrid. We turn packs into games, AR, rewards and first-party data, with no app download needed.')
+    meta(name='theme-color' content='#0c0b0c')
+    link(rel='icon' type='image/svg+xml' href='/img/icons/favicon.svg')
     link(rel='icon' type='image/png' sizes='32x32' href='/img/icons/favicon-32x32.png')
     link(rel='icon' type='image/png' sizes='16x16' href='/img/icons/favicon-16x16.png')
     link(rel='apple-touch-icon' href='/img/icons/apple-touch-icon.png')
@@ -20,6 +21,11 @@ html(lang='en')
     link(rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Poppins:wght@700;800&display=swap')
     link(rel='stylesheet' href='/css/style.css')
   body.en(data-lang='en')
+    //- Colour matrix (weighted least-squares fit): source brown/orange/pastel -> ink/red/paper, and the soft pastel blobs -> neutral paper tones.
+    //- Linear, so anti-aliased edges blend to grey instead of picking up a red fringe. Used by components/_recolor.scss.
+    svg(width='0' height='0' style='position:absolute' aria-hidden='true' focusable='false')
+      filter#ac-map(color-interpolation-filters='sRGB')
+        feColorMatrix(type='matrix' values='-0.4028 2.2804 -0.8211 0 -0.0092  -0.2569 0.4046 0.8729 0 0.0354  -0.2804 0.5866 0.7052 0 0.0352  0 0 0 1 0')
     include partials/_header
     .mainmenu-fader-layout
     include partials/_cookie-banner

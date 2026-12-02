@@ -22,7 +22,7 @@ body {
   color: var(--brown);
 }
 input, textarea { -webkit-appearance: none; border-radius: 0; padding: 0; }
-::selection { background: var(--orange); }
+::selection { background: var(--orange); color: var(--white); }
 .disable-scroll::-webkit-scrollbar { display: none; }
 .disable-scroll { scrollbar-width: none; }
 
@@ -44,7 +44,7 @@ input, textarea { -webkit-appearance: none; border-radius: 0; padding: 0; }
 .invisible { pointer-events: none; opacity: 0; visibility: hidden; }
 .display-none { visibility: hidden; }
 .cursor-pointer { cursor: pointer; }
-a.act { pointer-events: none; } // link to the current page (live: .magic-link.act)
+a.act { pointer-events: none; } // link to the current page
 .font-inherit { font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; }
 
 .page-layout { position: relative; width: 100%; float: left; }
@@ -66,3 +66,6 @@ svg.brown-stroke path { stroke: var(--brown) !important; }
 svg.brown-bg-stroke path { stroke: var(--brown-bg) !important; }
 svg.orange-stroke path { stroke: var(--orange) !important; }
 svg.white-stroke path { stroke: var(--white) !important; }
+
+// Tilted cards poke past the edge on phones; clip (not hidden) keeps position: sticky working
+html, body { overflow-x: clip; }

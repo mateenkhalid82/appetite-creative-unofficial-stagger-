@@ -3,11 +3,11 @@
     {
       "rotate": 15,
       "rotateClass": "rotate-15",
-      "img": "/img/problem1_2.avif",
-      "alt": "Trucks leave partially empty",
+      "img": "/img/ill/problem1.svg",
+      "alt": "Display ads get ignored",
       "preload": true,
-      "title": "Trucks leave<br> partially empty",
-      "desc": "You pay for full transport capacity while shipping unused space. Low load efficiency directly increases your cost per unit.",
+      "title": "Display ads<br> get ignored",
+      "desc": "Display banners average a 0.01% click-through rate. Most of your media spend never turns into a real conversation.",
       "hover": {
         "brown": false,
         "path": "M-1.94,575.89c61.12,11.99,195.88,23.52,303.61,2.64c82.34-15.96,149.78-54.97,146.53-80.52c-4.14-32.56-170-55.69-245.53-54.12c-62.41,1.29-192.15,28.3-192.73,43.56c-0.58,15.2,111.63,39.34,187.45,43.56c122.56,6.82,166.62-22.24,187.45-35.64c9.41-6.05,72.93-46.92,66-87.12c-5.48-31.81-66.65-49.8-225.73-84.48c-55.82-12.17-125.11-21.6-168.97,6.6c-7.12,4.58-35.03,22.52-31.68,38.28c7.13,33.6,149.56,25.66,231.01,21.12c105.38-5.87,138.54-19.43,162.37-44.88c6.89-7.37,37.62-40.2,31.68-76.56c-11.37-69.65-151.12-114.93-264.01-93.72c-76.26,14.33-160.95,41.67-155.77,60.72c3.58,13.16,56.32,27.68,204.61,29.04c89.11,0.82,125.1-0.66,165.01-27.72c11.71-7.94,54.12-36.7,52.8-72.6C449.79,99.54,307.22,36.7,182.87,45.22C108.64,50.31,20.5,53.14,21.82,99.34c2.64,58.08,160.62,30.46,204.61,30.36C359.62,129.41,390.18,83.98,402,74.26c15.14-12.45,38.54-31.69,34.32-48.84C427.86-8.96,314.75-8.93,236.99-8.9C173.27-8.88,102.95-4.51,27.1,6.94"
@@ -16,11 +16,11 @@
     {
       "rotate": -10,
       "rotateClass": "rotate-minus-10",
-      "img": "/img/problem2_2.avif",
-      "alt": "Overpayment for packaging",
+      "img": "/img/ill/problem2.svg",
+      "alt": "Packs that stay silent",
       "preload": true,
-      "title": "Overpayment<br> for packaging",
-      "desc": "Standard packaging is rarely optimized for transport economics. Small inefficiencies scale into significant recurring costs.",
+      "title": "Packs that<br> stay silent",
+      "desc": "Your pack is already in the shopper’s hand, and you already paid for it. Without a digital link it carries one fixed message and nothing more.",
       "hover": {
         "brown": true,
         "path": "M-20.42,591.73c0,0,187.45-26.4,307.57-31.68c59.48-2.61,176.89-9.24,168.97-26.4c-13.86-30.03-97.68-21.44-191.41-26.64c-93.72-5.2-248.32-18.24-253.45-44.64c-9.24-47.52,87.78-28.56,109.57-31.68s157.86,14.63,205.93,7.92c52.14-7.28,135.84-4.35,133.33-30.36c-3.96-40.92-48.18-44.12-105.61-46.2c-57.42-2.08-163.69-7.88-225.07-8.92s-84.48-7.28-91.08-26c-6.6-18.72,187.07-43.98,233.65-38.47c81.8,9.68,203.67-10.32,186.79-33.54c-21.12-29.04-77.88-42.24-238.27-26.77c-93.57,9.02-199.94,11.94-205.27-12.48c-11.88-54.47,168.31-59.19,224.41-57.11c56.1,2.08,204.51-10.15,211.21-29.04c12.54-35.35-149.83-37.04-203.29-42.24S8.62,97.32,5.32,70.29S164.39,40.42,243.59,37.3c63.36-2.5,201.82-12.65,241.57-21.12"
@@ -29,11 +29,11 @@
     {
       "rotate": 15,
       "rotateClass": "rotate-15",
-      "img": "/img/problem3_3.avif",
-      "alt": "Inefficent pallet usage",
+      "img": "/img/ill/problem3.svg",
+      "alt": "No first-party data",
       "preload": true,
-      "title": "Inefficent<br> pallet usage",
-      "desc": "Poor stacking logic reduces load density and increases shipments. More pallets mean more transport, handling, and storage expenses.",
+      "title": "No first-party<br> data",
+      "desc": "Retailers own the sale and the data. You never learn who bought, where they bought, or what would bring them back.",
       "hover": {
         "brown": false,
         "path": "M-1.94,575.89c61.12,11.99,195.88,23.52,303.61,2.64c82.34-15.96,149.78-54.97,146.53-80.52c-4.14-32.56-170-55.69-245.53-54.12c-62.41,1.29-192.15,28.3-192.73,43.56c-0.58,15.2,111.63,39.34,187.45,43.56c122.56,6.82,166.62-22.24,187.45-35.64c9.41-6.05,72.93-46.92,66-87.12c-5.48-31.81-66.65-49.8-225.73-84.48c-55.82-12.17-125.11-21.6-168.97,6.6c-7.12,4.58-35.03,22.52-31.68,38.28c7.13,33.6,149.56,25.66,231.01,21.12c105.38-5.87,138.54-19.43,162.37-44.88c6.89-7.37,37.62-40.2,31.68-76.56c-11.37-69.65-151.12-114.93-264.01-93.72c-76.26,14.33-160.95,41.67-155.77,60.72c3.58,13.16,56.32,27.68,204.61,29.04c89.11,0.82,125.1-0.66,165.01-27.72c11.71-7.94,54.12-36.7,52.8-72.6C449.79,99.54,307.22,36.7,182.87,45.22C108.64,50.31,20.5,53.14,21.82,99.34c2.64,58.08,160.62,30.46,204.61,30.36C359.62,129.41,390.18,83.98,402,74.26c15.14-12.45,38.54-31.69,34.32-48.84C427.86-8.96,314.75-8.93,236.99-8.9C173.27-8.88,102.95-4.51,27.1,6.94"
@@ -42,11 +42,11 @@
     {
       "rotate": -20,
       "rotateClass": "rotate-minus-20",
-      "img": "/img/problem4_2.avif",
-      "alt": "Inefficent pallet usage",
+      "img": "/img/ill/problem4.svg",
+      "alt": "Printed messages can’t change",
       "preload": true,
-      "title": "Excess<br> printed materials",
-      "desc": "Paper documents add hidden administrative and processing costs. They slow down workflows and increase error risk.",
+      "title": "Printed messages<br> can’t change",
+      "desc": "Once a run is printed, the copy is fixed for the life of the pack. Seasonal offers and new campaigns wait for the next print.",
       "hover": {
         "brown": true,
         "path": "M-20.42,591.73c0,0,187.45-26.4,307.57-31.68c59.48-2.61,176.89-9.24,168.97-26.4c-13.86-30.03-97.68-21.44-191.41-26.64c-93.72-5.2-248.32-18.24-253.45-44.64c-9.24-47.52,87.78-28.56,109.57-31.68s157.86,14.63,205.93,7.92c52.14-7.28,135.84-4.35,133.33-30.36c-3.96-40.92-48.18-44.12-105.61-46.2c-57.42-2.08-163.69-7.88-225.07-8.92s-84.48-7.28-91.08-26c-6.6-18.72,187.07-43.98,233.65-38.47c81.8,9.68,203.67-10.32,186.79-33.54c-21.12-29.04-77.88-42.24-238.27-26.77c-93.57,9.02-199.94,11.94-205.27-12.48c-11.88-54.47,168.31-59.19,224.41-57.11c56.1,2.08,204.51-10.15,211.21-29.04c12.54-35.35-149.83-37.04-203.29-42.24S8.62,97.32,5.32,70.29S164.39,40.42,243.59,37.3c63.36-2.5,201.82-12.65,241.57-21.12"
@@ -55,27 +55,27 @@
     {
       "rotate": 20,
       "rotateClass": "rotate-20",
-      "img": "/img/problem5_2.avif",
-      "alt": "Inefficent pallet usage",
+      "img": "/img/ill/problem5.svg",
+      "alt": "Results you can’t prove",
       "preload": false,
-      "title": "Manual,<br> paperbased processes",
-      "desc": "Operational time is spent on repetitive coordination and approvals. Manual steps reduce visibility and limit scalability.",
+      "title": "Results<br> you can’t prove",
+      "desc": "Packaging rarely reports back. Without scan, engagement and location data, its ROI stays a guess.",
       "hover": null
     }
   ],
   "optimize": {
     "noNeed": [
-      "No need to change carriers.",
-      "No complex IT implementation.",
-      "No disruption to your business."
+      "No app download needed.",
+      "No change to your packaging line.",
+      "No reprint to update the content."
     ],
     "services": [
-      "( Packaging efficency )",
-      "( Pallet optimization )",
-      "( Truck load maximization )",
-      "( Backhaul and partial-load utilization )",
-      "( Digitalization of documentation )",
-      "( Shipment and warehouse processes )"
+      "( Connected packaging )",
+      "( Games & AR )",
+      "( Web & apps )",
+      "( Branding & social )",
+      "( Ad formats & video )",
+      "( Consultancy )"
     ],
     "loop": {
       "desktop": "M28.11,11.81c0,0,59.16-17.94,104.96-3.31c38.44,12.28,46.25,42.2,47.93,66.12c2.47,35.14-36.4,45.3-50,26.56c-12.78-17.62,8.91-40.26,39.84-40.8c26.63-0.46,37.71,12.08,40.26,26.84c3.4,19.66-9.15,50.92-62.48,55.88c-56.76,5.29-73.48-29.92-60.28-60.28s77.22-55.44,118.81-42.9s66,46.42,51.48,87.78c-13.79,39.28-67.76,55.44-127.39,43.56C71.65,159.4,21.9,145.31,7.16,175.23c-15.17,30.79,11.88,62.04,11.88,62.04",
@@ -87,37 +87,37 @@
     }
   },
   "howItWorks": {
-    "desc": "First, we analyze your current logistics processes from packaging and pallet usage to transport and documentation. Then we idenvtify inefficiencies and design practical improvements that can be implemented quickly, delivering measurable savings without disrupting operations.",
+    "desc": "First, we set the goal, the audience and the right trigger for your pack: QR, NFC or AR. Then our UX designers and developers build the experience, launch it in 4 to 12 weeks, and keep improving it with live scan data, without disrupting your production.",
     "cards": [
       {
-        "img": "/img/how-it-works1.png",
-        "alt": "Analysis",
-        "head": "Analysis",
-        "desc": "We examine your actual shipments, routes, packaging, and documentation flow.",
+        "img": "/img/ill/hiw1.svg",
+        "alt": "Strategic planning",
+        "head": "Strategic<br> planning",
+        "desc": "We define your goals, your audience and the right technology for the pack.",
         "rotate": 20,
         "path": "M201.02-2.93C304.98,70.34,421.9,71.16,415.86,97.07c-16.85,72.23-339.56,45-335.63-51.48c1.98-48.51,90,12.64,161.38,39.6c89.1,33.66,155.17,60.33,164.35,85.14c13.52,36.55-120.15,71.93-240.58,66.33C68.4,232.15-17.73,166.69-6.89,141.62c12.83-29.68,108.23,21.27,213.85,42.57c115.37,23.27,238.25,45.67,247.51,65.34c19.14,40.67-470.33,70.38-455.39,20.07c5.35-18.01,478.35,43.89,480.68,70.2c3.41,38.43-446.07,166.15-478.04,66.58c-24.22-75.42,465.61-21.75,469.19,10.25c2.6,23.2-84.76,115.06-469.89,92.2"
       },
       {
-        "img": "/img/how-it-works2.png",
-        "alt": "Loss identification",
-        "head": "Loss<br> identification",
-        "desc": "We highlight specific inefficiencies in measurable numbers.",
+        "img": "/img/ill/hiw2.svg",
+        "alt": "Creative development",
+        "head": "Creative<br> development",
+        "desc": "Our UX designers and developers build the game, AR or web experience.",
         "rotate": -20,
         "path": "M270.96-2.93C167,70.34,50.07,71.16,56.12,97.07c16.85,72.23,339.56,45,335.63-51.48c-1.98-48.51-90,12.64-161.38,39.6c-89.1,33.66-155.17,60.33-164.35,85.14c-13.52,36.55,120.15,71.93,240.58,66.33c96.98-4.51,183.11-69.97,172.27-95.04c-12.83-29.68-108.23,21.27-213.85,42.57c-115.37,23.27-238.25,45.67-247.51,65.34c-19.14,40.67,470.33,70.38,455.39,20.07c-5.35-18.01-478.35,43.89-480.68,70.2c-3.41,38.43,446.07,166.15,478.04,66.58c24.22-75.42-465.61-21.75-469.19,10.25c-2.6,23.2,84.76,115.06,469.89,92.29"
       },
       {
-        "img": "/img/how-it-works3.png",
-        "alt": "Optimization plan",
-        "head": "Optimization plan",
-        "desc": "We propose realistic improvements without breaking your existing system.",
+        "img": "/img/ill/hiw3.svg",
+        "alt": "Launch",
+        "head": "Launch",
+        "desc": "Codes go to print and the experience goes live on Appelink, no app download needed.",
         "rotate": 20,
         "path": "M183.2-16.79c232.66,11.88,326.72,150.49,307.9,169.3c-29.54,29.54-345.53-86.13-326.72-114.85c25.78-39.34,291.07,109.9,288.1,173.26C449.2,281.2,14.89,135.68,53.5,88.16c43.72-53.81,395.03,200.98,400.97,245.53c5.94,44.55-456.41-103.95-425.72-146.53c10.99-15.24,431.33,198.33,430.67,224.74c-0.99,39.6-471.26-21.78-467.3-117.82c3.26-79.14,446.75,132.96,439.58,164.35c-5.2,22.76-248.5-0.99-452.45-40.59"
       },
       {
-        "img": "/img/how-it-works4.png",
-        "alt": "Implementation",
-        "head": "Implementation",
-        "desc": "We support execution and help secure measurable results.",
+        "img": "/img/ill/hiw4.svg",
+        "alt": "Measure and improve",
+        "head": "Measure &<br> improve",
+        "desc": "We track scans, engagement and location in real time and keep optimising.",
         "rotate": null,
         "path": "M270.96-2.93C167,70.34,50.07,71.16,56.12,97.07c16.85,72.23,339.56,45,335.63-51.48c-1.98-48.51-90,12.64-161.38,39.6c-89.1,33.66-155.17,60.33-164.35,85.14c-13.52,36.55,120.15,71.93,240.58,66.33c96.98-4.51,183.11-69.97,172.27-95.04c-12.83-29.68-108.23,21.27-213.85,42.57c-115.37,23.27-238.25,45.67-247.51,65.34c-19.14,40.67,470.33,70.38,455.39,20.07c-5.35-18.01-478.35,43.89-480.68,70.2c-3.41,38.43,446.07,166.15,478.04,66.58c24.22-75.42-465.61-21.75-469.19,10.25c-2.6,23.2,84.76,115.06,469.89,92.29"
       }
@@ -125,29 +125,29 @@
   },
   "whoItsFor": {
     "desc": [
-      "Our services are designed for companies whose operations depend on regular shipments, efficient packaging, and structured logistics processes.",
-      "We work especially well with cosmetic producers, medicine and pharmaceutical product companies, furniture manufacturers, building material suppliers, and food producers — businesses where logistics efficiency directly impacts margins."
+      "Our work is designed for brands whose product ends up in a shopper’s hand, and who want that moment to sell, engage and report back.",
+      "“Anything with a surface can play.” Appetite Creative works with food and drink brands, packaging manufacturers, health and pharma companies, events and venues, educators and nonprofits, across 43 countries, for clients like Coca-Cola, Tetra Pak, Starbucks, Vodafone and Bacardi."
     ],
     "cards": [
       {
-        "head": "Cosmetics producers",
-        "desc": "Optimizing packaging sizes, pallet layouts, and shipment planning to reduce transport costs while maintaining product protection and brand standards."
+        "head": "Food & Drink Brands",
+        "desc": "Scan-to-play games, rewards and loyalty on pack that lift sales and build a first-party database, as for Suntop, Ben & Jerry’s and Alpro."
       },
       {
-        "head": "Medicne & Pharmaceutical Companies",
-        "desc": "Improving packaging efficiency, documentation workflows, and shipment planning while maintaining strict regulatory and handling requirements."
+        "head": "Packaging Manufacturers",
+        "desc": "Turning cartons and containers into a digital channel your customers can buy into, as with Tetra Pak and Greiner Packaging."
       },
       {
-        "head": "Furniture Manufacturers",
-        "desc": "Increasing load density and optimizing packaging to transport more products per shipment, reducing logistics costs and improving delivery efficiency."
+        "head": "Health & Pharma Companies",
+        "desc": "Product authentication, education and feedback on pack, with GDPR-compliant data and EU hosting, as for Bayer and Merck."
       },
       {
-        "head": "Building Material Suppliers",
-        "desc": "Optimizing pallet usage, load planning, and transport efficiency for heavy and bulky materials where logistics costs directly affect margins."
+        "head": "Events & <br>Venues",
+        "desc": "QR and NFC experiences on tickets, posters and merchandise that keep visitors engaged before, during and after the day."
       },
       {
-        "head": "Food <br>Producers",
-        "desc": "Improving pallet layouts, packaging formats, and shipment planning to maximize transport efficiency while maintaining product safety."
+        "head": "Educators & Nonprofits",
+        "desc": "Interactive learning and sustainability messages that explain a cause in the moment people are holding it."
       }
     ]
   },
@@ -160,28 +160,28 @@
         "underline": "M1.01,4.15c13.3,1.39,21.16-1.33,36.26-1.87C58.22,1.53,62.69,5.73,77.2,5.22c15.79-0.55,29.38-2.94,36.66-3.08c11.4-0.23,18.96,2.69,34.68,1.97"
       },
       {
-        "text": "No outside benchmark",
+        "text": "No in-house game team",
         "underline": "M2.98,6.69C5.46,5.59,8.42,3.3,13.37,3.11s2.81,3.53,9.88,3.57s9.09-3.48,13.69-3.45s5.41,2.67,12.83,2.71S56.16,2.65,65,2.48c8.84-0.18,8.82,3.57,15.54,3.6c6.72,0.03,5.79-2.84,13.22-3.24c7.43-0.4,7.29,3.34,11.89,3.58s7.44-2.61,15.22-3.45s6,3.11,11.3,3.36c5.3,0.25,10.27-3.92,14.52-4.34"
       },
       {
-        "text": "Too close to the process",
+        "text": "No platform to run it on",
         "underline": "M1.73,7.96c-0.04,0.1,38.35-5.28,53.3-5.78c17.49-0.58,52.2,1.08,44.28,4.54S79.5,8.56,76.86,7.11C74.22,5.67,85,4.04,99.52,2.31s48.84,1.73,48.84,1.73"
       },
       {
-        "text": "Urgent work always wins",
+        "text": "Data and GDPR get complicated",
         "underline": "M2.56,8.29c0,0,16.63-3.2,23.93-4.29c11.06-1.65,24.7-2.37,25.96-2.41c0.04,0,0.04,0.05,0.01,0.06L38.61,7.88c-0.05,0.03-0.03,0.11,0.03,0.1c3.54-0.8,21.08-4.02,37.91-4.35c12.21-0.24,19.4,1.29,30.2,0.66c12.46-0.72,36.65-2.76,36.65-2.76"
       },
       {
-        "text": "Hidden inefficiencies stay hidden",
+        "text": "Print deadlines always win",
         "underline": "M1.01,4.15c13.3,1.39,21.16-1.33,36.26-1.87C58.22,1.53,62.69,5.73,77.2,5.22c15.79-0.55,29.38-2.94,36.66-3.08c11.4-0.23,18.96,2.69,34.68,1.97"
       }
     ],
-    "summary": "That is why an external perspective often finds savings internal teams miss."
+    "summary": "That is why more than 90% of brands come back to us for another campaign."
   },
   "whoWeAre": {
-    "name": "CEO, Ineta Pelše",
+    "name": "Founder & MD, Jenny Stanley",
     "heading": "Who we are",
-    "text": "We are a team focused on practical logistics optimization and measurable efficency. The driving force behind the company is founder and CEO Ineta Pelše, whose experience and leadership shape the strategies that turn operational complexity into tangible savings.",
+    "text": "We are Appetite Creative, a female-owned connected packaging studio in London, Dubai and Madrid, turning packs into games, AR, rewards and first-party data since 2014. The driving force behind the studio is founder and Managing Director Jenny Stanley, author of Connected Packaging: The Game-Changing Marketing Tool.",
     "loop": {
       "desktop": "M164.15,2.76c0,0,37.97,0.22,62.04,35.64c34.98,51.48,24.64,177.11-142.57,173.59c-125.07-2.63-89.76-102.52-4.62-108.25c81.95-5.51,145.48,25.4,154.45,130.69c8.58,100.76-124.09,133.33-124.09,133.33",
       "portrait": "M36.68,1.09c0,0,23.22,5.73,43.48,33.4c18.04,24.64,12.06,65.1-16.83,81.29c-25.52,14.3-65.96-13.53-45.21-44.33C39.9,39.11,81.04,58.69,92.7,89.27c9.97,26.14,8.14,67.98-21.34,98.78c-25.82,26.98-47.52,34.32-55.88,80.52c-7.67,42.38-0.44,80.08-0.44,80.08"
@@ -192,13 +192,13 @@
     }
   },
   "testimonials": {
-    "heading": "What Clients Say About Working With",
+    "heading": "What Brands Got From Working With",
     "cards": [
       {
-        "photo": "/img/cat_586/member_4.jpg",
-        "name": "Marcus Heide",
-        "role": "Head of Supply Chain, Kühne AG",
-        "quote": "Working with Ordix reshaped how we think about route planning. We cut annual logistics costs by 11% in the first year, savings that went directly into expanding our last-mile coverage in Eastern Europe. The system paid for itself within eight months.",
+        "photo": "/img/work/tetrapak-ea.webp",
+        "name": "Susanne McKinley",
+        "role": "Marketing Manager, Tetra Pak",
+        "quote": "They have ideas and expertise that pushed us toward the best end product.",
         "mask": {
           "child": 2,
           "path": "M-49.12,147.31c52.94-48.86,81.38-104.79,96.4-127C73.58-18.61-0.86,276.79-8.88,328.13c-5.82,37.26-22.44,96.7-18.53,93.03c3.91-3.67,31.31-59.93,56.5-111.23c25.19-51.3,65.02-161.72,90.38-215.56s35.64-83.44,37.62-80.52c1.98,2.92,6.1,7.85-6.6,79.2C137.79,164.4,84.41,317.6,71.95,392.7c-24.42,87.12-14.83,98.11-13.86,99.66c1.62,2.6,49.42-115.07,50.16-116.83c35.7-84.04,58.92-141.76,95.7-227.71s53.8-127.3,60.06-137.95c1.97-3.34,24.89-40.08,23.76-24.42c-0.41,5.68-15.12,80.23-33,166.33c-17.88,86.1-40.92,187.45-40.92,187.45s-31.02,120.79-23.1,121.45c9.9,1.32,34.12-54.48,62.7-128.71C282.04,257.75,375.67,1.97,388.76,7.24c13.1,5.28-79.52,439.66-77.14,484.15c2.38,44.49,106.1-156.65,134.56-216.17",
@@ -209,10 +209,10 @@
         }
       },
       {
-        "photo": "/img/cat_586/member_3.jpg",
-        "name": "Elena Makinen",
-        "role": "Business Process Lead, ABC logistics",
-        "quote": "I was skeptical about yet another optimization platform, but the integration was seamless and the analytics are genuinely useful. We identified two redundant carrier contracts in the first audi, eliminating them saved us €38,000 annually without impacting service levels.",
+        "photo": "/img/work/suntop.png",
+        "name": "Suntop",
+        "role": "Connected packaging, Saudi Arabia & GCC",
+        "quote": "QR codes on pack, tied to a One Piece anime partnership, brought 1M unique visitors and 5.6M page views in four months, all GDPR compliant.",
         "mask": {
           "child": 3,
           "path": "M-33,149.15c0,0,47.52-64.68,100.98-92.4S216.49,7.9,295.7,34.96s85.8,77.22,87.12,148.51s0,154.45-69.3,195.37c-82.65,48.8-163.03,52.8-237.61-6.6c-64.99-51.76-31.46-189.49,40.26-239.59c48.18-33.66,112.21-24.42,149.17,19.8s39.6,94.38-15.84,135.31c-17.75,13.1-76.56,31.68-94.38,0.66c-32.38-56.37,30.93-113.27,67.98-60.72",
@@ -223,10 +223,10 @@
         }
       },
       {
-        "photo": "/img/cat_586/member_2.jpg",
-        "name": "Andrei Volkov",
-        "role": "Operations Director, Asstra AT",
-        "quote": "We were losing roughly 3–4 hours per week per dispatcher to manual load matching. Ordix reduced that to under 30 minutes. That efficiency gain scaled across a team of 14 people, it's the equivalent of hiring two additional coordinators without the overhead.",
+        "photo": "/img/work/benjerrys.webp",
+        "name": "Ben & Jerry’s",
+        "role": "Web app, Cookie Dough ’Wich launch",
+        "quote": "An animated voucher web app that loads in 900 ms drew more than 50,000 registrants and a record number of voucher downloads.",
         "mask": {
           "child": 4,
           "path": "M-61.38,174.23C-0.66,146.51,56.35,67.47,68.8,49.04c21.82-32.28-39.92,212.71-46.58,255.29c-4.83,30.91-18.61,80.2-15.37,77.15c3.24-3.04,25.97-49.7,46.86-92.25c20.89-42.55,53.92-134.12,74.95-178.77s29.56-69.2,31.2-66.78c1.64,2.42,5.06,6.51-5.47,65.69c-10.54,59.18-30.92,126.51-41.26,188.79c-20.25,72.26-12.3,81.36-11.5,82.66c1.35,2.15,40.98-95.43,41.6-96.89c29.61-69.7,24.98-57.85,55.49-129.13s44.62-105.57,49.81-114.4c1.63-2.77,20.64-33.24,19.71-20.25c-0.34,4.71-12.54,66.54-27.37,137.94c-14.83,71.41-33.94,155.46-33.94,155.46s-35.3,126.79-28.74,127.34c8.21,1.09,37.88-71.79,61.58-133.36c23.7-61.56,101.35-273.69,112.22-269.32c10.86,4.38-65.95,364.63-63.97,401.52c1.97,36.89,87.99-129.92,111.6-179.28",
@@ -237,10 +237,10 @@
         }
       },
       {
-        "photo": "/img/cat_586/member_1.jpg",
-        "name": "Tomáš Brůžek",
-        "role": "Logistics Process Manager, LGSM",
-        "quote": "Our on-time delivery rate was sitting at 81%. Six months after implementing Ordix, it climbed to 94%. For our clients in the automotive sector, that margin is the difference between a renewed contract and a lost one.",
+        "photo": "/img/work/starbucks.webp",
+        "name": "Starbucks",
+        "role": "Games & AR",
+        "quote": "A branded game reached a 90% engagement rate, turning a coffee break into a moment of play with the brand.",
         "mask": {
           "child": 5,
           "path": "M-33,149.15c0,0,47.52-64.68,100.98-92.4S216.49,7.9,295.7,34.96s85.8,77.22,87.12,148.51s0,154.45-69.3,195.37c-82.65,48.8-163.03,52.8-237.61-6.6c-64.99-51.76-31.46-189.49,40.26-239.59c48.18-33.66,112.21-24.42,149.17,19.8s39.6,94.38-15.84,135.31c-17.75,13.1-76.56,31.68-94.38,0.66c-32.38-56.37,30.93-113.27,67.98-60.72",
@@ -259,58 +259,221 @@
     },
     "contacts": [
       {
-        "href": "tel:+37126816446",
-        "label": "+371 26816446"
+        "href": "tel:+447814394310",
+        "label": "+44 7814 394 310"
       },
       {
-        "href": "mailto:info@ordix.org",
-        "label": "info@ordix.org"
+        "href": "mailto:jenny@appetitecreative.com",
+        "label": "jenny@appetitecreative.com"
       }
     ],
     "company": {
-      "name": "SIA ARC Transport",
+      "name": "Digi Futures Limited",
       "rows": [
         [
-          "Reg.No.:",
-          "40103235869"
+          "Company no.:",
+          "10071605"
         ],
         [
-          "VAT no.:",
-          "LV40103235869"
+          "Registered office:",
+          "9 Tring Road"
         ],
         [
-          "Legal address:",
-          "Skultes 15, Skulte, Latvija"
+          "",
+          "Edlesborough, LU6 2EQ"
         ],
         null,
         [
-          "Bank name:",
-          "AS Luminor"
+          "Studios:",
+          "London · Dubai · Madrid"
         ],
         [
-          "SWIFT code:",
-          "RIKOLV2X"
-        ],
-        [
-          "Bank account:",
-          "LV11RIKO0000084469641 (EUR)"
+          "Dubai:",
+          "+971 581 774 188"
         ]
       ]
     },
     "social": [
       {
-        "href": "https://www.facebook.com/",
-        "label": "Facebook"
+        "href": "https://www.linkedin.com/company/appetitecreative/",
+        "label": "LinkedIn"
       },
       {
-        "href": "https://www.instagram.com/",
+        "href": "https://www.instagram.com/appetitecreative/",
         "label": "Instagram"
+      },
+      {
+        "href": "https://www.facebook.com/appetitecreative/",
+        "label": "Facebook"
       }
     ],
-    "copyright": "© 2026 Ordix",
+    "copyright": "© 2026 Appetite Creative",
     "madeBy": {
-      "href": "https://vahrushev.com",
-      "label": "Vahrushev Branding & Design"
+      "label": "Stagger"
     }
+  },
+  "clients": {
+    "label": "Trusted by brands in 43 countries",
+    "logos": [
+      {
+        "slug": "coca-cola",
+        "name": "Coca-Cola",
+        "ratio": 3.176
+      },
+      {
+        "slug": "tetra-pak",
+        "name": "Tetra Pak",
+        "ratio": 1
+      },
+      {
+        "slug": "starbucks",
+        "name": "Starbucks",
+        "ratio": 1
+      },
+      {
+        "slug": "vodafone",
+        "name": "Vodafone",
+        "ratio": 1.129
+      },
+      {
+        "slug": "ben-and-jerrys",
+        "name": "Ben & Jerry’s",
+        "ratio": 3.394
+      },
+      {
+        "slug": "pepsico",
+        "name": "PepsiCo",
+        "ratio": 3.263
+      },
+      {
+        "slug": "nestle",
+        "name": "Nestlé",
+        "ratio": 3.541
+      },
+      {
+        "slug": "mars",
+        "name": "Mars",
+        "ratio": 3.519
+      },
+      {
+        "slug": "bacardi",
+        "name": "Bacardi",
+        "ratio": 1.863
+      },
+      {
+        "slug": "bayer",
+        "name": "Bayer",
+        "ratio": 1
+      },
+      {
+        "slug": "merck",
+        "name": "Merck",
+        "ratio": 6.316
+      },
+      {
+        "slug": "alpro",
+        "name": "Alpro",
+        "ratio": 2.077
+      },
+      {
+        "slug": "emmi",
+        "name": "Emmi",
+        "ratio": 1.949
+      },
+      {
+        "slug": "suntop",
+        "name": "Suntop",
+        "ratio": 1
+      },
+      {
+        "slug": "almarai",
+        "name": "Almarai",
+        "ratio": 1.577
+      },
+      {
+        "slug": "woodlands",
+        "name": "Woodlands Dairy",
+        "ratio": 2.041
+      },
+      {
+        "slug": "banga",
+        "name": "Banga",
+        "ratio": 1.512
+      },
+      {
+        "slug": "schweppes",
+        "name": "Schweppes",
+        "ratio": 3.853
+      },
+      {
+        "slug": "colgate",
+        "name": "Colgate",
+        "ratio": 2.432
+      },
+      {
+        "slug": "lego",
+        "name": "LEGO",
+        "ratio": 2.125
+      },
+      {
+        "slug": "adidas",
+        "name": "Adidas",
+        "ratio": 1.469
+      },
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "ratio": 3.212
+      },
+      {
+        "slug": "chanel",
+        "name": "Chanel",
+        "ratio": 1.519
+      },
+      {
+        "slug": "pandora",
+        "name": "Pandora",
+        "ratio": 4.846
+      },
+      {
+        "slug": "emirates",
+        "name": "Emirates",
+        "ratio": 1.448
+      },
+      {
+        "slug": "british-airways",
+        "name": "British Airways",
+        "ratio": 2.4
+      },
+      {
+        "slug": "mercedes-benz",
+        "name": "Mercedes-Benz",
+        "ratio": 1.154
+      },
+      {
+        "slug": "porsche",
+        "name": "Porsche",
+        "ratio": 0.841
+      }
+    ]
+  },
+  "prefooterSides": {
+    "stats": [
+      {
+        "value": "14%",
+        "label": "scan rate on pack",
+        "note": "vs 0.01% click-through on display ads"
+      },
+      {
+        "value": "4–12",
+        "label": "weeks from plan to launch",
+        "note": "most campaigns, in 43 countries"
+      }
+    ],
+    "pills": [
+      "No app needed",
+      "GDPR-ready data"
+    ],
+    "line": "Your next pack is<br>already at the printer."
   }
 }

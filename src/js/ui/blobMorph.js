@@ -1,5 +1,5 @@
 // Morphs one SVG path through three shapes (from -> mid -> to) by progress 0..1.
-// Replaces the live site's Snap.svg usage (class `k`): paths are converted to absolute cubic segments
+// Replaces a Snap.svg dependency: paths are converted to absolute cubic segments
 // so shapes written with mixed c/C commands can be interpolated number by number.
 
 // Snap's mina easings (exact formulas from snap.svg-min.js; note Snap's "easeout" is pow 1.7)

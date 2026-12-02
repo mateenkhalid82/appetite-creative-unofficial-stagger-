@@ -1,4 +1,4 @@
-// Same UA checks as the live site; the classes switch CSS (e.g. Safari video filters, no cursor on mobile).
+// User-agent checks; the classes switch CSS (e.g. Safari video filters, no cursor on mobile).
 const ua = navigator.userAgent;
 const android = /Android/i.test(ua);
 const ios = /iPhone|iPad|iPod/i.test(ua);
@@ -22,11 +22,11 @@ export function applyDeviceClasses() {
 
   const el = document.getElementById('scroll_width_catcher_element');
   document.documentElement.style.setProperty('--scrollbar-width', `${el.offsetWidth - el.clientWidth}px`);
-  el.remove(); // on the live site the AJAX page body replaces it; it must not take up space
+  el.remove(); // only needed for the measurement; it must not take up space
 
 }
 
-// CSS needs these from JS (live site sets them on every resize): screen aspect ratio and, on Samsung, 100vh
+// CSS needs these from JS (set on every resize): screen aspect ratio and, on Samsung, 100vh
 export function setViewportVars() {
   const g = document.querySelector('.grid-grid');
   const root = document.documentElement.style;
