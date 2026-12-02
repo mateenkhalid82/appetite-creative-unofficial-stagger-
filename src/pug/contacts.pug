@@ -1,0 +1,32 @@
+extends _layout
+
+block title
+  title Contacts
+
+block content
+  //- Video, giant CONTACTS and the lines spring in on load (cont-line-anim, 0.11 s apart)
+  .section-prlx.section-pastel.section-contacts-intro
+    .section-wrap.section-with-standard-margins
+      .contacts-intro-block.poppins-extrabold
+        video.magic-preload(muted playsinline autoplay loop src='/video/contacts.mp4')
+        h1.prlx.font-inherit.cont-line-anim Contacts
+        .contacts-intro-text.font-inherit
+          .cont-line.cont-line-anim
+            | Feel free to email us at:#{' '}
+            a.cursor-pointer.underlined-link(href='mailto:info@ordix.org') info@ordix.org#{' '}
+              +squiggle
+            br
+            br
+          .cont-line.cont-line-anim
+            | or call:#{' '}
+            a.cursor-pointer.underlined-link(href='tel:+37126816446') +371 26816446#{' '}
+              +squiggle
+            br
+            br
+          .cont-line.cont-line-anim
+            | we'll be happy to hear your questions, ideas, and explore new connections.#{' '}
+            br
+          .cont-line.cont-line-anim Or you can:
+        .mp-hero-btn.contacts-cta-wrap.cont-line-anim
+          +cta('Request an audit', '/request-an-audit/')
+  include sections/_footer

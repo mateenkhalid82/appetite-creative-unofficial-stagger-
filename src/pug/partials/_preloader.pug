@@ -1,0 +1,31 @@
+//- Loader: three morphing blobs (white, orange, brown) that sweep across the screen, plus the first-visit
+//- running man on an orange progress bar with a counter. Driven by js/ui/preloader.js.
+.loader-layout#loaderLayout
+  .loader-wrapper1
+    .preloader-background
+      .pbg.pbg-3
+        svg#preloaderBackground3(viewBox='0 0 3000 1000')
+      .pbg.pbg-2
+        svg#preloaderBackground2(viewBox='0 0 3000 1000')
+      .pbg.pbg-1
+        svg#preloaderBackground(viewBox='0 0 3000 1000')
+
+    .loader-only-first-time#loaderFirstTimeLoad
+      .loader-first-time-bg
+      .lm-pic
+        .lm-pic-wrapper
+          .lm-pic-wrapper2
+            .lm-logo-1#lmProgressBar
+              .lmProgressBar-bar-body
+              .lm-loadin-text.lm-loadin-text2
+                .lm-lt-anim
+                  .lm-video-container
+                    video#lm-video(autoplay loop muted playsinline preload='auto' fetchpriority='high')
+                      source(src='/video/running-loader.mov' type='video/mp4; codecs="hvc1"')
+                      source(src='/video/running-loader.webm' type='video/webm')
+                .lm-lt-progress2#loading_progress2 0%
+
+    //- Used for page-to-page transitions (later pages)
+    .preloader-allpages.invisible#preloaderAllpages
+      .lm-loadin-text
+        .lm-lt-progress#loading_progress 0%

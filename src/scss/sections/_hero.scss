@@ -1,0 +1,90 @@
+.mainpage-hero { position: relative; float: left; width: 100%; background: var(--orange); }
+.mp-hero-body { position: sticky; float: left; width: 100%; height: var(--viewport-height); top: 0; overflow: hidden; }
+.mp-hero-placeholder { position: absolute; height: var(--viewport-height); top: 0; left: 0; pointer-events: none; width: 1px; }
+.mp-hero-inner { position: absolute; inset: 0; display: flex; transform-origin: 50% 50%; background-color: var(--pastel); height: var(--viewport-height); overflow: hidden; width: 100%; }
+.mp-hero-inner-wrap { position: relative; float: left; inset: 0; display: flex; align-items: center; transform-origin: 50% 50%; width: 100%; }
+
+// Brush strokes that wipe the hero into the next section
+.mp-hero-fader { position: absolute; pointer-events: none; width: 100%; height: 100%; top: 0; left: 0; }
+.mp-hero-fader svg { width: 100%; height: 100%; }
+.mp-hero-fader svg path { stroke: var(--pastel); fill: none; }
+
+.mp-hero-text-block {
+  position: relative; z-index: 2; flex: 0 0 auto; display: flex; flex-direction: column;
+  padding-left: calc(var(--content-margins) + var(--lft-x2)); padding-top: 5em;
+  --animation-delay: 0.2s; --transform-y: 4vw; --transform-x: 0vw;
+}
+.mp-hero-heading { text-transform: uppercase; color: var(--brown); font-size: 4.95em; line-height: 0.88; margin: 0 0 0.28em; }
+
+// Lines start squashed thin + stretched tall, then spring to rest once body.dataLoaded is set
+%hero-line {
+  position: relative; clear: both; font-size: inherit; font-weight: inherit; float: left; transform-origin: 0 0;
+  transition: transform 2s var(--ease-spring-mini), opacity 0.4s ease-in-out;
+  transform: translate3d(var(--transform-x), var(--transform-y), 0) scale3d(0.8, 1.9, 1); opacity: 0;
+}
+.h1-line { @extend %hero-line; }
+.h1-line:nth-child(1) { transition-delay: calc(var(--animation-delay) + 0.2s); }
+.h1-line:nth-child(2) { transition-delay: calc(var(--animation-delay) + 0.3s); }
+.h1-line:nth-child(3) { transition-delay: calc(var(--animation-delay) + 0.4s); }
+
+.mp-hero-sub { color: var(--brown); font-size: 3.5em; line-height: 0.9; margin: 0 0 1.1em; letter-spacing: -0.02em; max-width: 8em; }
+.hero-sub-line { @extend %hero-line; font-family: inherit; font-style: inherit; }
+.hero-sub-line:nth-child(1) { transition-delay: calc(var(--animation-delay) + 0.5s); }
+.hero-sub-line:nth-child(2) { transition-delay: calc(var(--animation-delay) + 0.6s); }
+
+.mp-hero-btn { @extend %hero-line; transition-delay: calc(var(--animation-delay) + 0.8s); }
+body.dataLoaded {
+  .h1-line, .hero-sub-line, .mp-hero-btn { transform: translate3d(0, 0, 0) scale3d(1, 1, 1); opacity: 1; }
+}
+
+// Character video
+.mp-hero-media { position: absolute; display: flex; align-items: flex-end; pointer-events: none; --video-width: 45.703125vw; width: var(--video-width); height: calc(var(--video-width) / 0.820476858345021); left: 53vw; }
+.mp-hero-media video, .mp-hero-img { filter: contrast(0.99) saturate(1.1); height: 100%; width: 100%; display: block; position: absolute; left: 0; top: 0; object-fit: cover; object-position: 0% 0%; }
+.mp-hero-img { opacity: 0; transition: opacity 0.7s ease-in-out; will-change: opacity; }
+body.safari .mp-hero-media { right: calc(1.382vw - 16.096px + 16px); }
+body.safari .mp-hero-media video { filter: contrast(0.97) saturate(1.1); }
+body.ios .mp-hero-media video, body.ipad .mp-hero-media video { filter: contrast(0.99) saturate(1.1); }
+
+.hero-optimization-word { font-size: inherit; font-weight: inherit; }
+
+// Vertical SCROLL ticker
+.mp-hero-scroll { position: absolute; left: var(--content-margins); bottom: var(--content-margins); width: calc(var(--content-margins) * 2); overflow: hidden; height: 11rem; color: var(--brown); pointer-events: none; }
+.mp-hero-scroll-track { display: flex; flex-direction: column; align-items: center; gap: 0.5em; padding-bottom: 0.5em; animation: mp-scroll-down 6s linear infinite; will-change: transform; }
+.mp-hero-scroll-text { font-size: 0.8rem; letter-spacing: 0; text-transform: uppercase; writing-mode: sideways-lr; }
+body.safari .mp-hero-scroll-text { writing-mode: vertical-lr; }
+.mp-hero-scroll-sep { display: block; width: 1px; height: 2em; background: currentColor; }
+
+@media (orientation: landscape) {
+  .mp-hero-sub { max-width: 8em; }
+  .mp-hero-media { top: 50%; transform: translate3d(0, -46%, 0); }
+  .hero-optimization-word { letter-spacing: 0.018em; --easing-f: cubic-bezier(0.51, 0.36, 0.7, 1); transition: letter-spacing var(--easing-f) 0.85s; }
+  body.safari .hero-optimization-word { --easing-f: cubic-bezier(0.81, 0.1, 0.62, 0.96); }
+}
+// "OPTIMIZATION" is pulled tight when the man points at it (frame 60). Must come after the landscape rule above.
+.hero-optimization-word-ready, body.safari .hero-optimization-word-ready { letter-spacing: -0.06em; }
+@media (min-aspect-ratio: 1494/620) and (orientation: landscape) { .mp-hero-cta { top: -4em; right: -3.6em; } }
+@media (min-aspect-ratio: 16/8) and (orientation: landscape) {
+  .mp-hero-media { transform: translate3d(0, -38%, 0); }
+  .mp-hero-text-block { padding-top: 8.5em; }
+  .mp-hero-sub { font-size: 2.8em; margin: 0 0 0.7em; }
+  .mp-hero-heading { line-height: 0.84; }
+}
+@media (max-aspect-ratio: 4/3) and (orientation: landscape) {
+  .mp-hero-media { transform: translate3d(0, -50%, 0); }
+  .mp-hero-text-block { padding-top: 2em; }
+}
+@media (orientation: portrait) {
+  .mp-hero-text-block { --transform-y: 8vw; --animation-delay: 0.4s; }
+  .mp-hero-btn { position: absolute; order: 1; margin-left: 0; margin-bottom: 0.8em; align-self: flex-start; transition-delay: calc(var(--animation-delay) + 0.15s); }
+  .mp-hero-inner, .mp-hero-inner-wrap { flex-direction: column; align-items: stretch; justify-content: flex-start; overflow: hidden; height: var(--viewport-height); }
+  .mp-hero-media { position: relative; --top-margin: calc(var(--viewport-height) * 0.07); order: 1; flex: 1 1 0; min-height: 0; margin-top: var(--top-margin); width: 100%; display: flex; align-items: flex-start; justify-content: flex-end; overflow: unset; left: auto; }
+  .mp-hero-text-block { order: 2; position: relative; z-index: 2; flex: 0 0 auto; padding-left: var(--content-margins); padding-right: var(--content-margins); padding-top: 0; padding-bottom: 1.5em; }
+  .mp-hero-heading { font-size: 3.3em; line-height: 0.88; margin-bottom: 0.15em; order: 2; }
+  .mp-hero-sub { font-size: 2.3em; margin-bottom: 0; order: 3; }
+  .mp-hero-cta { margin-left: 0; transform: translate(0, -120%); }
+  .mp-hero-scroll { left: auto; right: 0; width: calc(var(--content-margins) * 2); }
+  .mp-hero-img, .mp-hero-media video { object-fit: contain; object-position: 100% 0%; right: -15vw; left: unset; height: 120%; }
+}
+@media (max-aspect-ratio: 665/1139) and (orientation: portrait) { .mp-hero-img, .mp-hero-media video { object-fit: cover; height: 100%; right: -10vw; } }
+@media (max-aspect-ratio: 366/517) and (orientation: portrait) { .mp-hero-img, .mp-hero-media video { right: -15vw; } }
+@media (max-aspect-ratio: 415/590) and (orientation: portrait) { .mp-hero-media { overflow: hidden; } }

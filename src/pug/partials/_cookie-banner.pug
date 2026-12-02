@@ -1,0 +1,40 @@
+//- Cookie consent: collapsed box (Deny / Settings / Accept) and an expanded settings panel.
+//- Appears 5.9 s after the first load (7 s on mobile); choice saved in localStorage. js/ui/cookieBanner.js
+- const options = [['necessary', 'Essential', 'Essential cookies and services are used to support key website functions, such as remembering the user’s selected language.'], ['statistics', 'Statistics', 'Statistical cookies help us understand how visitors interact with the website by collecting and reporting information anonymously.'], ['marketing', 'Marketing', 'Marketing cookies are used to track visitors across websites to display ads that are relevant and engaging.'], ['functional', 'Functional', 'Functional cookies enable the website to provide enhanced features, such as the use of Google Maps in the Contacts section.']]
+- const toggleIds = { statistics: 'statToggle', marketing: 'marketingToggle', functional: 'functionalToggle' }
+.cookie-banner-container.c-b-hidden
+  .cookies-banner-bg.cookies-banner-hidden
+  .c-b.c-b-collapsed-mode.c-b-align-center#cookieBanner
+    .c-b-body
+      .c-b-collapsed
+        .cookie-text
+          h3  We use cookies
+          | Our website uses cookies to give you the best experience. Read more about how we handle your data in our#{' '}
+          a.cursor-pointer(href='/cookies/') Cookies policy
+        .c-b-button-row
+          button.c-b-btn.c-b-btn-deny.cursor-pointer#CBDenyAllBtn(type='button') Deny
+          button.c-b-btn.c-b-btn-adjust.cursor-pointer#CBAdjustBtn(type='button') Settings
+          button.c-b-btn._c-b-btn-accept.cursor-pointer#CBAcceptAllBtn(type='button') Accept
+
+      .c-b-expanded
+        .c-b-section
+          h3 Privacy preferences
+          p
+            | This website uses cookies and similar tracking technologies. You can choose to accept or decline their use below. Read more about how we handle your data in our#{' '}
+            a.cursor-pointer(href='/cookies/') Cookies policy
+        .c-b-section
+          each o in options
+            .cookie-option.cursor-pointer(data-category=o[0])
+              span.c-b-toggle-icon(id=`icon-${o[0]}`) +
+              span.c-b-switch-label= o[1]
+              label.c-b-toggle
+                if o[0] === 'necessary'
+                  input(type='checkbox' checked disabled aria-label=o[1])
+                else
+                  input(type='checkbox' id=toggleIds[o[0]] aria-label=o[1])
+                span.c-b-slider
+            p.c-b-info-text.c-b-hidden(id=`info-${o[0]}`)= o[2]
+        .c-b-button-row
+          button.c-b-btn.cursor-pointer#CBAcceptAllExpandedBtn(type='button') Allow All
+          button.c-b-btn.c-b-btn-deny.cursor-pointer#CBDenyAllExpandedBtn(type='button') Deny All
+          button.c-b-btn.c-b-btn-accept.cursor-pointer#CBSaveSettingsBtn(type='button') Save

@@ -1,0 +1,17 @@
+//- "So, why not do it internally?": desk video (plays only while on screen), static serif heading
+//- (its split animation is switched off on the live site: `_prlx`), five huge lines that go from 70% to full
+//- opacity, each with a hand-drawn orange underline drawn by scroll.
+- const sec = data.home.internally
+.section-prlx.section-pastel.section-internally
+  .section-wrap.section-with-standard-margins
+    .wndii-block.poppins-extrabold
+      video.prlx.magic-preload(autoplay loop muted playsinline src=sec.video)
+      h3._prlx._font-inherit.instrument-serif-regular(data-spliteandanimate='true' data-recovery-comein='up')= sec.heading
+      ._prlx.wndii-text.font-inherit(data-spliteandanimate='true' data-recovery-comein='up')
+        each item in sec.items
+          .prlx.wndii-item.poppins-extrabold
+            .prlx.font-inherit.wndii-item-text(data-begin='0%' data-end='10%' data-opacitystart='0.7' data-opacity='1')= item.text
+            .prlx.wndii-underline(data-begin='10%' data-end='40%' data-path-paint data-tracker='true' data-trackerfrom='0' data-trackerto='1' data-trackeprecisionlevel='4' data-min-stroke='2' data-max-stroke='2')
+              svg.desktopSvg(viewBox='0 0 150 10' preserveAspectRatio='none')
+                path(d=item.underline)
+      .wndii-summery.instrument-serif-regular= sec.summary

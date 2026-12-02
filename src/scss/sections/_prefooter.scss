@@ -1,0 +1,142 @@
+@use 'sass:list';
+
+@keyframes letter-whoWeAre-comein {
+  0% { transform: scale3d(1, 1, 1) translate3d(0, 0.9em, 0); opacity: 0; animation-timing-function: ease-in; }
+  18% { transform: scale3d(1.1, 0.85, 1) translate3d(0, 0, 0); opacity: 1; animation-timing-function: var(--ease-spring-hard); }
+  100% { transform: scale3d(1, 1, 1) translate3d(0, 0, 0); opacity: 1; }
+}
+@keyframes levitate {
+  0% { transform: translate3d(0, 0, 0); }
+  14% { transform: translate3d(calc(var(--float-unit) * 0.33), calc(var(--float-unit) * -0.52), 0); }
+  28% { transform: translate3d(calc(var(--float-unit) * -0.26), calc(var(--float-unit) * -0.89), 0); }
+  42% { transform: translate3d(calc(var(--float-unit) * 0.41), calc(var(--float-unit) * -0.70), 0); }
+  56% { transform: translate3d(calc(var(--float-unit) * -0.33), calc(var(--float-unit) * -1.0), 0); }
+  70% { transform: translate3d(calc(var(--float-unit) * 0.26), calc(var(--float-unit) * -0.59), 0); }
+  84% { transform: translate3d(calc(var(--float-unit) * -0.15), calc(var(--float-unit) * -0.30), 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+// Word split (js/core/splitWords.js)
+.word, .word-content { font-family: inherit; font-size: inherit; line-height: inherit; display: inline-block; line-height: 1.1em; }
+.word { overflow: hidden; }
+.word-content { transform: translateY(100%); }
+
+// ---- Who We Are: pinned so the block's bottom sits at the screen's bottom
+.section-we-are {
+  position: sticky; margin-bottom: var(--margin-bottom);
+  --height-mobile-correction: 0px;
+  top: calc(var(--viewport-height) - (var(--block-padding-top) + var(--photo-height) + var(--margin-bottom) + var(--height-mobile-correction)));
+  --photo-width: var(--w-x4); --photo-height: calc(var(--photo-width) / 0.77639751552795);
+  --block-padding-top: 5em; --margin-bottom: 3em;
+}
+.who-we-are-anchor { position: absolute; top: -5em; pointer-events: none; }
+.who-we-are-h3-tracker { position: absolute; top: 0; width: 100%; height: 10px; box-sizing: border-box; pointer-events: none; }
+.wa-block { position: relative; float: left; width: var(--w-x6); left: var(--lft-x2); padding-top: var(--block-padding-top); }
+.wa-photo { position: relative; float: right; width: var(--photo-width); height: var(--photo-height); overflow: hidden; border-radius: 1.9em; background: url(/img/ineta-photo.png) no-repeat; background-size: cover; }
+.wa-name { position: absolute; color: var(--orange); bottom: 1em; left: 1.5em; }
+.wa-block h3 { position: absolute; color: var(--orange); top: 0; left: 0; font-size: 11.5em; line-height: 0.85; width: var(--w-x5); }
+.wa-block h3 .word { transform-origin: 50% 0%; overflow: unset; line-height: inherit; }
+.wa-block h3 .word-content { transform-origin: 50% 0%; line-height: inherit; }
+// Words pop in one after another: 0.1s + 0.025s per word
+.wa-block h3.come-in .word-content {
+  animation: letter-whoWeAre-comein 1.9s var(--ease-spring-hard) both;
+  --basic-delay: 0.1s; --next-char-delay: 0.025s; --no: 0;
+  animation-delay: calc(var(--basic-delay) + var(--no) * var(--next-char-delay));
+  transform: scale3d(1, 1, 1) translate3d(0, 0.9em, 0); opacity: 0;
+}
+@for $i from 2 through 15 {
+  .wa-block h3.come-in .word:nth-child(#{$i}) .word-content { --no: #{$i}; }
+}
+.wa-text { position: absolute; bottom: 0; width: var(--w-x2); left: 0; font-size: 1.5em; }
+.who-we-are-lines-tracker { position: absolute; width: 18em; aspect-ratio: 0.651595744680851; top: 15em; left: 10em; pointer-events: none; }
+.wa-path, .wa-arrow { position: absolute; width: 18em; aspect-ratio: 0.651595744680851; top: 15em; left: 10em; }
+.wa-path svg path, .wa-arrow svg path { fill: none; }
+.who-we-are-lines-tracker2 { position: absolute; left: 0; height: 9%; width: 20%; bottom: -9%; }
+
+// ---- Testimonials panel
+.testimonials-body { position: relative; float: left; z-index: 9; width: 100%; height: auto; }
+.testimonials-outer { position: relative; float: left; top: 0; left: 0; width: 100%; transform-origin: 50% 0%; overflow: hidden; }
+.testimonials-outer-2 { position: relative; float: left; width: 100%; background-color: var(--brown-bg); transform-origin: 50% 100%; }
+.testimonials-wrap { position: relative; float: left; width: 100%; color: var(--orange); box-sizing: border-box; margin: 5em 0; }
+.testimonials-wrap-2 { position: relative; float: left; width: 100%; }
+.testimonials-h3 { position: relative; float: left; margin-left: var(--lft-x2); width: var(--w-x6); font-size: 6.5em; line-height: 0.9; }
+.testimonials-h3 span { display: none; }
+.yoga { position: absolute; width: 24.8rem; aspect-ratio: 1.424050632911392; background: url(/img/yoga.png) no-repeat; background-size: contain; bottom: -4rem; left: 18.7rem; z-index: 2; --float-unit: 0.7em; animation: levitate 10s cubic-bezier(0.45, 0, 0.55, 1) infinite; will-change: transform; }
+
+.testimonials-container {
+  position: relative; min-width: 100%; white-space: normal; overflow: hidden; width: 100%; float: none; counter-reset: testimonial;
+  padding-top: 7%; padding-bottom: 5%;
+  --card-w: calc(var(--w-x3) * 0.75); --card-h: calc(var(--card-w) / 0.864640883977901);
+  height: var(--card-h);
+}
+.testimonials-container .swiper-wrapper { align-items: stretch; }
+.testimonials-container .swiper-slide { height: auto; flex-shrink: 0; }
+.testimonials-card-blank { display: flex; width: calc(var(--w-x1) + var(--content-margins) * 2); aspect-ratio: 0.864640883977901; background: transparent; overflow: hidden; position: relative; float: left; white-space: normal; }
+.testimonials-card { display: flex; counter-increment: testimonial; width: var(--card-w); height: var(--card-h); margin-right: var(--content-margins); position: relative; float: left; white-space: normal; }
+
+// Fly-in: from below, small and tilted 7°, staggered 0.1s
+.testimonials-card2 { position: relative; transition: transform 1.4s var(--ease-spring-hard); transform: translate3d(0, 20%, 0) scale3d(0.8, 0.8, 1) rotate3d(0, 0, 1, 7deg); }
+.swiper-wrapper.come-in .testimonials-card2 { transform: translate3d(0, 0, 0) scale3d(1, 1, 1) rotate3d(0, 0, 1, 0deg); }
+@for $i from 1 through 5 {
+  .testimonials-card:nth-child(#{$i}) .testimonials-card2 { transition-delay: #{($i - 1) * 0.1}s; }
+}
+.testimonials-card-wrap { position: relative; float: left; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--orange); border-radius: 1.2em; padding: 2em 1.5em 1em; overflow: hidden; transition: transform 0.8s var(--ease-spring-mini); box-sizing: border-box; }
+@for $i from 1 through 4 {
+  .testimonials-card:nth-child(#{$i}) .testimonials-card-wrap { transition-delay: #{($i - 1) * 0.02}s; }
+}
+// While dragging, every card leans into the drag
+.swiper-left .testimonials-card-wrap { transform: scale3d(0.9, 0.9, 1) rotate3d(0, 0, 1, 3.5deg) skew(-2deg); }
+.swiper-right .testimonials-card-wrap { transform: scale3d(0.9, 0.9, 1) rotate3d(0, 0, 1, -3.5deg) skew(2deg); }
+@media (pointer: fine) {
+  $hover: (-5%, -9deg), (-2%, -2deg), (-0%, 0deg), (2%, 5deg), (5%, 6deg);
+  @for $i from 2 through 6 {
+    .testimonials-container:not(.swiper-left):not(.swiper-right) .testimonials-card:nth-child(#{$i}):hover .testimonials-card-wrap {
+      transform: translate3d(list.nth(list.nth($hover, $i - 1), 1), -10%, 0) rotate3d(0, 0, 1, list.nth(list.nth($hover, $i - 1), 2));
+    }
+  }
+}
+.testimonials-card__header { flex: 0 0 auto; z-index: 2; transform: translate3d(0, 0, 0); pointer-events: none; }
+.testimonials-card__name { font-size: 3em; color: var(--brown); margin: 0 0 0.1em; }
+.testimonials-card__role { font-size: 1.5em; color: var(--brown); margin: 0; }
+.testimonials-card__bottom { margin-top: auto; display: flex; flex-direction: column; align-items: center; width: 100%; z-index: 2; transform: translate3d(0, 0, 0); pointer-events: none; }
+.testimonials-card__indicator { display: flex; align-items: flex-end; justify-content: center; font-size: 0.85em; color: var(--brown); }
+.testimonials-card__number { flex: 0 0 auto; font-size: 0.7em; font-weight: 600; color: var(--brown); padding-top: 1.3em; width: 100%; }
+.testimonials-card__number::before { content: '(' counter(testimonial, decimal-leading-zero) ')'; }
+.testimonials-card__photo { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-position: 50%; background-size: cover; background-repeat: no-repeat; }
+.testimonials-card__photo div { background-position: 50%; background-size: cover; background-repeat: no-repeat; }
+.testimonials-card__photo img { width: 100%; height: 100%; position: relative; object-fit: cover; }
+
+// ---- Prefooter guy + big CTA
+.prefooter-button-body { position: relative; float: left; width: 100%; height: 100dvh; }
+.prefooter-button { height: 86dvh; position: relative; top: 0; box-sizing: border-box; }
+.prefooter-button-wrap { display: flex; justify-content: center; align-items: center; top: calc(86dvh - 4em); position: relative; }
+.prefooter-cta { margin-left: 0; --cta-btn-font-size: 1.2rem; }
+.prefooter-cta .mp-hero-cta-txt > span { font-size: 1.7em; }
+.prefooter-cta .burst-svg { width: calc(1.8em * 1.3); height: calc(4.2em * 1.3); }
+.prefooter-cta .mp-hero-cta-border { border: 2.5px solid var(--brown-bg); }
+.button-guy { position: absolute; width: 35vh; aspect-ratio: 0.58252427184466; bottom: 4.7em; background: url(/img/button-guy.png) no-repeat; background-size: contain; display: none; }
+.prefooter-guy { position: absolute; --height: calc(86dvh - 4em); height: var(--height); bottom: calc(var(--height) * -1); left: 50%; transform: translate3d(-50%, 0, 0); pointer-events: none; }
+.prefooter-guy video { position: relative; width: auto; height: 100%; object-fit: contain; top: -1.4%; filter: contrast(0.99) saturate(1.1); }
+.prefooter-guy-tracker { position: absolute; height: 100%; width: 100%; left: 0; bottom: calc((var(--height) / 2) * -1); }
+@media (min-aspect-ratio: 1494 / 620) and (orientation: landscape) { .mp-hero-cta.prefooter-cta { top: unset; right: unset; } }
+
+@media (orientation: portrait) {
+  .section-we-are { --photo-width: var(--w-x5); --block-padding-top: 10em; --height-mobile-correction: 8em; --margin-bottom: 10em; }
+  .wa-block { width: var(--w-x7); left: var(--lft-x1); }
+  .wa-photo { width: var(--w-x5); }
+  .wa-block h3 { font-size: 7.5em; width: var(--w-x7); }
+  .wa-text { position: relative; float: left; width: var(--w-x6); font-size: 1.7em; margin-left: var(--lft-x2); margin-top: 1.5em; }
+  .wa-path, .wa-arrow { width: 6.7em; aspect-ratio: 0.284090909090909; top: 13em; left: 3em; }
+  .testimonials-outer { border-radius: 1.5em / 1.3em; }
+  .testimonials-h3 { left: var(--content-margins); width: var(--w-x7); font-size: 4.1em; margin-bottom: 2.4em; margin-left: 0; }
+  .testimonials-h3 span { width: 3em; display: inline-block; }
+  .yoga { width: 21.8rem; bottom: -10rem; left: 1.7rem; --float-unit: 0.6em; }
+  .testimonials-container { --card-w: calc(var(--w-x6) * 0.9); padding-top: 10%; }
+  .testimonials-container .testimonials-card-blank { width: var(--content-margins); }
+  .testimonials-container .testimonials-card { width: calc(var(--w-x6) * 0.9); }
+  .prefooter-button-body { margin-top: -0.75vw; height: 75dvh; min-height: 70dvh; }
+  .mp-hero-cta.prefooter-cta { margin-left: 0; transform: translate(0, 0%); }
+  .button-guy { width: 13em; }
+  .prefooter-guy { --height: calc(68dvh - 4em); }
+  .prefooter-button-wrap { top: calc(68dvh - 4em); }
+}

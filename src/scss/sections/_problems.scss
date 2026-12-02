@@ -1,0 +1,74 @@
+@keyframes card-squeeze {
+  0% { transform: scale3d(1, 1, 1) translate3d(0, 0, 0); animation-timing-function: ease-in; }
+  18% { transform: scale3d(0.95, 1.1, 1) translate3d(0, -2em, 0); animation-timing-function: var(--ease-spring-hard); }
+  100% { transform: scale3d(1, 1, 1) translate3d(0, -2em, 0); }
+}
+
+.mp-second-section { position: relative; float: left; width: var(--w-x6); padding-left: var(--lft-x2); --card-height: 70dvh; }
+
+// Heading pinned in the middle of the screen while the cards stack over it
+.mss-header, .mss-header-tracker { position: sticky; float: left; width: 100%; top: 0; padding-top: calc((var(--viewport-height) - 10em) / 2); margin-bottom: calc(var(--card-height) / 2); }
+.mss-header-tracker { position: absolute; pointer-events: none; }
+.mss-header h2 { position: relative; float: left; width: 100%; font-size: 5em; line-height: 0.85; color: var(--brown); }
+.mss-header-h2-line { font-size: inherit; line-height: inherit; font-family: inherit; font-weight: inherit; display: inline-block; }
+.mss-header-small { font-size: 0.49em; display: inline-block; vertical-align: top; padding-left: 0.4em; width: 10em; line-height: 0.8; padding-top: 0.07em; }
+.mss-header-small-line { font-size: inherit; line-height: inherit; font-family: inherit; font-weight: inherit; display: inline-block; }
+.mss-header-small-line.line-animation { --start-delay: 0.5s; --translate-y: 2em; }
+.mss-header.come-in .mss-header-h2-line,
+.mss-header.come-in .mss-header-small-line { transform: translate3d(0, 0, 0) scale3d(1, 1, 1); opacity: 1; }
+
+// Sticky cards, 20em apart, each centred on screen so they pile up
+.mss-card {
+  position: sticky; height: var(--card-height); width: calc(var(--card-height) / 1.26316); margin: auto;
+  --card-top: calc((var(--viewport-height) - var(--card-height)) / 2 + 3.7em);
+  top: var(--card-top); margin-top: 20em;
+}
+.mss-card-first { margin-top: var(--viewport-height); }
+.mss-card.come-in { animation: card-squeeze 0.9s var(--ease-spring-hard) both; }
+.mss-card-wrap { position: relative; width: 100%; height: 100%; background-color: var(--white); border-radius: 1.5em; overflow: hidden; }
+
+// Invisible copies of the card stack, offset so each span marks when "its" card arrives
+.mss-card-ctrl { position: absolute; width: 10%; left: 0; pointer-events: none; }
+.mss-section-tracker { position: absolute; pointer-events: none; top: 20vh; left: 0; }
+.not-sticky { position: relative; }
+.mss-card-ctrl .mss-card { background: transparent; top: calc((var(--viewport-height) - var(--card-top) - var(--card-height)) + var(--card-height) - 2em); }
+.mss-card-ctrl .mss-card span { top: calc((var(--viewport-height) - var(--card-top) - var(--card-height)) * -1 + var(--card-height) * -1 + 2em); display: block; position: absolute; width: 100%; height: 100%; }
+
+.rotate-20 { transform: rotate3d(0, 0, 1, 20deg); }
+.rotate-minus-20 { transform: rotate3d(0, 0, 1, -20deg); }
+.rotate-15 { transform: rotate3d(0, 0, 1, 15deg); }
+.rotate-minus-15 { transform: rotate3d(0, 0, 1, -15deg); }
+.rotate-10 { transform: rotate3d(0, 0, 1, 10deg); }
+.rotate-minus-10 { transform: rotate3d(0, 0, 1, -10deg); }
+
+// Brush stroke painted over a card while the next one arrives
+.mss-card-hover { position: absolute; width: 100%; height: 100%; top: 0; left: 0; }
+.mss-card-hover svg { width: 100%; height: 100%; }
+.mss-card-hover svg path { stroke: var(--orange); fill: none; }
+
+// Card contents, sized in dvh so the card scales with screen height
+.card-container { --card-width: 100%; --card-mitrics: 1dvh; width: var(--card-width); height: 100%; display: flex; flex-direction: column; overflow: hidden; box-sizing: border-box; padding-left: var(--grid-col-gap); padding-right: var(--grid-col-gap); }
+.card__media { width: 100%; aspect-ratio: 1.345291479820628 / 1; flex: 0 0 auto; overflow: hidden; padding: calc(var(--card-mitrics) * 1.5) var(--card-mitrics) 0 var(--card-mitrics); box-sizing: border-box; }
+.card__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.card__title { flex: 0 0 auto; text-align: center; align-self: stretch; font-size: calc(var(--card-mitrics) * 7); line-height: 0.9; }
+.card__descriptor { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 calc(var(--card-mitrics) * 3); font-size: calc(var(--card-mitrics) * 1.7); line-height: 0.9; }
+
+// "Most companies lose 5–20%…" pinned mid-screen
+.mss-summary { position: relative; float: left; width: var(--w-x6); margin-left: var(--lft-x2); font-size: 3.8em; line-height: 0.85; text-align: center; margin-top: calc(var(--viewport-height) / 3); height: calc(var(--viewport-height) / 2); }
+.mss-summary-elem { position: sticky; width: 100%; top: calc(50% - 1em); height: 0; }
+.mss-summary-elem-wrap { position: absolute; width: 100%; }
+
+@media (orientation: portrait) {
+  .mss-section-tracker { top: 65vh; }
+  .card-container { --card-mitrics: 1.74vw; }
+  .mp-second-section { width: var(--w-x7); padding-left: var(--lft-x1); --card-height: calc(var(--w-x7) * 1.26316); }
+  .mss-header-small { padding-left: 0; padding-top: 0.3em; width: 100%; }
+  .mss-card-first { margin-top: calc(var(--viewport-height) * 1.5); }
+  .mss-summary { width: var(--w-x7); margin-left: var(--content-margins); font-size: 2.8em; height: calc(var(--viewport-height) / 1.55); }
+  .mss-summary-elem { top: calc(50% - 1.7em); }
+}
+@media (orientation: portrait) and (min-width: 600px) {
+  .card-container { --card-mitrics: 1.48vw; }
+  .mss-header h2 { font-size: 4em; }
+  .mp-second-section { --card-height: calc(var(--w-x6) * 1.26316); }
+}

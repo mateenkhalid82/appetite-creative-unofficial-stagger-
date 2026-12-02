@@ -1,0 +1,68 @@
+.instrument-serif-regular { font-family: 'Instrument Serif', serif; font-weight: 400; font-style: normal; letter-spacing: -0.01em; text-transform: initial; }
+.poppins-bold { font-family: 'Poppins', sans-serif; font-weight: 700; font-style: normal; letter-spacing: -0.06em; text-transform: uppercase; }
+.poppins-extrabold { font-family: 'Poppins', sans-serif; font-weight: 800; font-style: normal; letter-spacing: -0.06em; text-transform: uppercase; }
+
+* { font-family: var(--font-serif); font-optical-sizing: auto; font-weight: 400; font-style: normal; font-size: var(--font-size); }
+
+html, body, div, span, p, a, del, em, img, ol, ul, li, fieldset, form, label { margin: 0; padding: 0; border: 0; vertical-align: baseline; }
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; padding: 0; margin: 0; }
+ol, ul { list-style: none; }
+input:focus, textarea:focus { outline: 0; }
+img { border: none; }
+h1, h2, h3, h4, h5 { font-weight: normal; padding: 0; margin: 0; }
+a { text-decoration: none; }
+html, body { line-height: 1; min-height: 100%; scroll-behavior: smooth; }
+html.scrolling, body.scrolling { scroll-behavior: auto; }
+body {
+  -webkit-text-size-adjust: none;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  text-rendering: optimizeLegibility !important;
+  background: var(--pastel);
+  color: var(--brown);
+}
+input, textarea { -webkit-appearance: none; border-radius: 0; padding: 0; }
+::selection { background: var(--orange); }
+.disable-scroll::-webkit-scrollbar { display: none; }
+.disable-scroll { scrollbar-width: none; }
+
+// Measures the scrollbar width once (JS reads it into --scrollbar-width)
+.scroll-width-catcher-element { position: relative; float: left; min-height: 20vh; width: 100%; overflow: scroll; opacity: 0; }
+.scroll-width-catcher-element2 { position: relative; float: left; min-height: 40vh; height: 40vh; width: 100%; }
+
+// Grid overlay (debug, invisible) + 1vw/1vh measuring element used by the scroll engine
+.grid-grid { position: fixed; width: calc(100% - var(--content-margins) * 2); box-sizing: border-box; margin-left: var(--content-margins); margin-right: var(--content-margins); height: 100%; display: block; z-index: 30; pointer-events: none; }
+.grid-grid .grid-col { position: relative; float: left; height: 100%; border: 1px dashed grey; width: var(--grid-col-width); box-sizing: border-box; margin-right: var(--grid-col-gap); opacity: 0.1; }
+.grid-grid .grid-col:nth-child(8) { margin-right: 0; }
+.measure-elem-xyz { float: left; position: absolute; width: 1vw; height: 1vh; opacity: 0; visibility: hidden; }
+@media (orientation: portrait) {
+  .grid-grid .grid-col:nth-child(6) { margin-right: var(--grid-col-gap); }
+  .grid-grid .grid-col:nth-child(7) { margin-right: 0; }
+  .grid-grid .grid-col:last-child { display: none; }
+}
+
+.invisible { pointer-events: none; opacity: 0; visibility: hidden; }
+.display-none { visibility: hidden; }
+.cursor-pointer { cursor: pointer; }
+a.act { pointer-events: none; } // link to the current page (live: .magic-link.act)
+.font-inherit { font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; }
+
+.page-layout { position: relative; width: 100%; float: left; }
+.page-scroll { position: relative; float: left; width: 100%; height: auto; }
+.site-content { position: relative; float: left; width: 100%; }
+
+.section-prlx { position: relative; float: left; width: 100%; }
+.section-with-standard-margins { width: var(--content-width-with-margins); margin-left: var(--content-margins); margin-right: var(--content-margins); }
+.section-pastel { background-color: var(--pastel); }
+.section-brown { background-color: var(--brown-bg); }
+.sub-section { position: relative; float: left; width: 100%; min-height: 100dvh; }
+.sub-section-body { position: relative; float: left; }
+
+// Grain texture laid over a section
+.offset-shader::after { content: ''; position: absolute; width: 100%; height: 100%; left: 0; top: 0; pointer-events: none; background: url(/img/shader-offset2.webp); z-index: 3; background-size: 117px auto; opacity: 0.26; mix-blend-mode: color-dodge; }
+
+// Brush-stroke colour helpers
+svg.brown-stroke path { stroke: var(--brown) !important; }
+svg.brown-bg-stroke path { stroke: var(--brown-bg) !important; }
+svg.orange-stroke path { stroke: var(--orange) !important; }
+svg.white-stroke path { stroke: var(--white) !important; }

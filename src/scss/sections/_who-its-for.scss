@@ -1,0 +1,113 @@
+@use 'sass:list';
+@keyframes letter-comein {
+  0% { transform: scale3d(1, 1, 1) translate3d(0, 0, 0); animation-timing-function: ease-in; }
+  18% { transform: scale3d(1.29, 0.7, 1) translate3d(0, -0.4em, 0); animation-timing-function: var(--ease-bounce); }
+  100% { transform: scale3d(1, 1, 1) translate3d(0, -0.4em, 0); }
+}
+
+:root { --wif-card-width: 17vw; --wif-card-height: calc(var(--wif-card-width) * 1.2822); --wif-cards-gap: 1em; }
+
+.bb2 { z-index: 2; }
+.who-its-for-section { --header-h3-height: 120dvh; --sticky-top: 50dvh; --h3-size: 8.7em; }
+.who-its-for-anchor { position: absolute; top: 50vh; pointer-events: none; }
+
+// Each letter sits in a column that starts at a different height; the letter is sticky at 50dvh,
+// so they arrive one at a time and line up in the middle of the screen.
+.who-its-for-h3 { text-align: center; font-size: var(--h3-size); position: relative; display: flex; justify-content: center; height: var(--header-h3-height); }
+.wif-letter-wrap { font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; position: relative; --top: 0; top: var(--top); height: calc(var(--header-h3-height) - var(--top)); }
+$tops: 70, 40, 15, 50, 90, 60, 70, 30, 20, 10, 50, 90, 20, 60, 40;
+@for $i from 1 through list.length($tops) {
+  .wif-letter-wrap:nth-child(#{$i}) { --top: #{list.nth($tops, $i)}dvh; }
+}
+.wif-letter { position: sticky; top: var(--sticky-top); font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; transform-origin: 50% 15%; }
+.wif-letter.come-in { animation: letter-comein 0.9s var(--ease-spring-hard) both; }
+
+.wif-text-desc { position: relative; margin-left: auto; margin-right: auto; width: var(--w-x4); text-align: center; }
+
+// Pinned block (280dvh of scroll) holding the description and the card fan
+.wif-under-header {
+  position: relative; float: left; width: 100%; height: var(--sticky-scroll-height);
+  --sticky-scroll-height: 280dvh; --block-height: 60dvh;
+  --top-sticky: calc((var(--viewport-height) - var(--block-height)) / 2 - 0.5em);
+  padding-bottom: calc(var(--aspect-ratio) * 3em);
+}
+.wif-under-header-wrap { position: sticky; width: 100%; top: var(--top-sticky); height: var(--block-height); }
+.wif-cards-tracker { position: absolute; display: grid; grid-template-rows: repeat(5, 1fr); height: calc(var(--sticky-scroll-height) - var(--viewport-height) + var(--top-sticky)); width: 100%; bottom: 0; pointer-events: none; }
+.wif-cards { position: relative; margin-left: auto; margin-right: auto; width: var(--w-x8); text-align: center; --font-height-coef: 1; }
+.wif-cards-track-catcher { position: relative; float: left; width: 100%; }
+
+// Card position = centre of the row minus (card + gap) × (--no - 1); steps only change the variables
+.wif-card-wrap {
+  position: absolute; width: var(--wif-card-width); height: var(--wif-card-height); top: 0; z-index: 4; counter-increment: card-no;
+  --card-center: calc(var(--wif-card-width) / 2); --card-center-default: calc(var(--wif-card-width) / 2);
+  --no: 1;
+  --card-position-x: calc(var(--w-x8) / 2 - var(--card-center) - (var(--wif-card-width) + var(--wif-cards-gap)) * (var(--no) - 1));
+  --card-position-y: 0vw; --card-rotate: 4deg; --scale: 0.85;
+  transform: translate3d(var(--card-position-x), var(--card-position-y), 0) rotate3d(0, 0, 1, var(--card-rotate)) scale3d(var(--scale), var(--scale), 1);
+  transform-origin: 50% 50%; transition: transform 0.6s var(--ease-spring-mini); opacity: 0; pointer-events: none;
+}
+.wif-card-wrap:nth-child(1) { --card-position-y: 7em; }
+.wif-card-wrap:nth-child(3) { --no: 1; }
+.wif-card-wrap:nth-child(4), .wif-card-wrap:nth-child(5) { --no: 0; }
+
+// [step][card] = (--no, --card-rotate, --card-position-y, centred?) — values from the live CSS
+$fan: (
+  1: ((1, 4deg, 3em, true),),
+  2: ((2, -4deg, 3em, false), (1, 2deg, 2.5em, false)),
+  3: ((2, 4deg, 1.5em, true), (1, -2deg, 3em, true), (0, 2deg, 1.5em, true)),
+  4: ((3, -4deg, 1em, false), (2, 2deg, 3em, false), (1, -2deg, 3em, false), (0, 3deg, 1em, false)),
+  5: ((3, 4deg, -2em, true), (2, -2deg, 1.5em, true), (1, 2deg, 3em, true), (0, -3deg, 1.5em, true), (-1, 3deg, -2em, true)),
+);
+@each $step, $cards in $fan {
+  @for $i from 1 through list.length($cards) {
+    $c: list.nth($cards, $i);
+    .wif-ctc-#{$step}.come-in .wif-card-wrap:nth-child(#{$i}) {
+      @if $step > 1 { @if list.nth($c, 4) { --card-center: var(--card-center-default); } @else { --card-center: 0px; } }
+      opacity: 1; --no: #{list.nth($c, 1)}; --card-rotate: #{list.nth($c, 2)}; --card-position-y: #{list.nth($c, 3)}; --scale: 1; pointer-events: all;
+    }
+  }
+}
+
+.wif-card-body { position: absolute; width: 100%; height: 100%; top: 0; left: 0; background-color: var(--white); border-radius: 1.1em; overflow: hidden; transition: transform 0.8s var(--ease-spring-mini); }
+.wif-card-content {
+  position: relative; display: flex; flex-direction: column; width: 100%; height: 100%; box-sizing: border-box;
+  padding: calc(1.1em * var(--font-height-coef)) var(--content-margins); text-align: center; justify-content: end; row-gap: calc(1em * var(--font-height-coef));
+  background-size: auto 20%; background-position: 50% 7%; background-repeat: no-repeat;
+}
+@for $i from 1 through 5 {
+  .wif-card-wrap:nth-child(#{$i}) .wif-card-content { background-image: url(/img/icon#{$i}.avif); }
+}
+.wif-head { font-size: calc(2em * var(--font-height-coef)); line-height: 0.9; width: 100%; flex-grow: 1; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 1em; }
+.wif-card-desc { width: 95%; margin-left: auto; margin-right: auto; font-size: calc(0.6em * var(--font-height-coef)); }
+
+// Hover: lift and tilt by position
+@media (pointer: fine) {
+  $hover: (-5%, -9deg), (-2%, -2deg), (-0%, 0deg), (2%, 5deg), (5%, 6deg);
+  .wif-card-wrap:hover .wif-card-body { transform: translate3d(-5%, -10%, 0) rotate3d(0, 0, 1, -9deg); }
+  @for $i from 2 through 5 {
+    .wif-card-wrap:nth-child(#{$i}):hover .wif-card-body { transform: translate3d(list.nth(list.nth($hover, $i), 1), -10%, 0) rotate3d(0, 0, 1, list.nth(list.nth($hover, $i), 2)); }
+  }
+}
+
+@media (max-aspect-ratio: 1000/610) and (orientation: landscape) { .wif-under-header { padding-bottom: 0; } }
+@media (min-aspect-ratio: 1000/420) and (orientation: landscape) { .wif-under-header { padding-bottom: calc(var(--aspect-ratio) * 4em); } }
+@media (min-aspect-ratio: 1036/460) and (orientation: landscape) { .wif-under-header { --top-sticky: calc((var(--viewport-height) - var(--block-height)) / 2 - 2.5em); } }
+@media (max-aspect-ratio: 1036/560) and (orientation: landscape) { .wif-under-header { --top-sticky: calc((var(--viewport-height) - var(--block-height)) / 2 + 2.5em); } }
+
+@media (orientation: portrait) {
+  .who-its-for-anchor { top: 75vh; }
+  :root { --wif-card-width: var(--w-x4); --wif-cards-gap: 1em; }
+  .wif-under-header { --sticky-scroll-height: auto; --block-height: 100%; --top-sticky: 0; padding-bottom: 0; }
+  .who-its-for-section { --h3-size: 4.2em; }
+  .wif-text-desc { width: var(--w-x5); padding-bottom: 3em; }
+  .wif-under-header-wrap { position: relative; width: 100%; top: var(--top-sticky); float: left; overflow: unset; }
+  .wif-cards { width: var(--w-x7); --font-height-coef: 1.2; }
+  .wif-card-wrap:nth-child(1), .wif-card-wrap:nth-child(2), .wif-card-wrap:nth-child(3), .wif-card-wrap:nth-child(4), .wif-card-wrap:nth-child(5) { --card-position-y: 10em; --card-position-x: 0; }
+  .wif-card-wrap { position: relative; --card-rotate: 0deg; --card-position-y: 0; margin: auto; margin-top: var(--wif-cards-gap); }
+  .wif-cards-tracker { height: calc((var(--wif-card-height) + var(--wif-cards-gap)) * 5); bottom: calc(var(--wif-card-height) * -1); }
+  @for $s from 1 through 5 {
+    @for $i from 1 through $s {
+      .wif-ctc-#{$s}.come-in .wif-card-wrap:nth-child(#{$i}) { --card-position-x: 0; --card-position-y: 0; }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+include _mixins
+
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1')
+    block title
+      title Ordix™ — We deliver logistics optimization
+    //- Repeat visits skip the first-visit runner (set before first paint; js/ui/preloader.js)
+    script.
+      try { if (sessionStorage.getItem('ordix-visited')) document.documentElement.classList.add('ordix-visited'); } catch (e) {}
+    meta(name='description' content='Logistics optimization services that reduce costs and improve efficiency without disrupting operations. We identify hidden inefficiencies and turn them into measurable savings.')
+    meta(name='theme-color' content='#2f0610')
+    link(rel='icon' type='image/png' sizes='32x32' href='/img/icons/favicon-32x32.png')
+    link(rel='icon' type='image/png' sizes='16x16' href='/img/icons/favicon-16x16.png')
+    link(rel='apple-touch-icon' href='/img/icons/apple-touch-icon.png')
+    link(rel='preconnect' href='https://fonts.googleapis.com')
+    link(rel='preconnect' href='https://fonts.gstatic.com' crossorigin)
+    link(rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Poppins:wght@700;800&display=swap')
+    link(rel='stylesheet' href='/css/style.css')
+  body.en(data-lang='en')
+    include partials/_header
+    .mainmenu-fader-layout
+    include partials/_cookie-banner
+    include partials/_preloader
+    include partials/_cursor
+
+    .grid-grid.invisible
+      - for (let i = 0; i < 8; i++)
+        .grid-col
+      .measure-elem-xyz
+
+    .page-layout
+      .page-scroll#pageScroll
+        .site-content#siteContent
+          .scroll-width-catcher-element#scroll_width_catcher_element
+            .scroll-width-catcher-element2
+          block content
+
+    script(type='module' src='/js/main.js')

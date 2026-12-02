@@ -1,0 +1,39 @@
+//- Section 2: "Logistics costs are rising" + 5 sticky problem cards that stack, untwist and squeeze, + summary line.
+//- Cards come from data.home.problems. Each card is wiped by a brush stroke while the NEXT card arrives
+//- (its tracker is .mss-span-N+1), so the last card has no stroke.
+.sub-section-body.section-with-standard-margins.mp-second-section
+  .mss-header-tracker
+  .prlx.mss-header(data-begin='30%' data-recovery-comein='up' data-someonesborders='.mss-header-tracker')
+    h2.poppins-extrabold
+      span.mss-header-h2-line.line-animation Logistics costs are
+      | #{' '}
+      span.mss-header-h2-line.line-animation rising
+      | #{' '}
+      span.mss-header-small.instrument-serif-regular
+        span.mss-header-small-line.line-animation But you don’t clearly
+        | #{' '}
+        span.mss-header-small-line.line-animation see where the losses occur
+
+  //- Invisible scroll trackers, one per card
+  .mss-card-ctrl
+    .mss-section-tracker#challenges
+    each card, i in data.home.problems
+      div.mss-card.not-sticky(class=[i === 0 && 'mss-card-first', `mss-${i + 1}`])
+        span(class=`mss-span-${i + 1}`)
+
+  each card, i in data.home.problems
+    div.prlx.mss-card(class=i === 0 && 'mss-card-first' data-someonesborders=`.mss-${i + 1}` data-recovery-comein='up')
+      div.prlx.mss-card-wrap(class=card.rotateClass data-rotate=`0,0,1,${card.rotate}` data-reverse='true' data-end='0' data-begin='20%' data-someonesborders=`.mss-span-${i + 1}`)
+        .card-container
+          .card__media
+            img(src=card.img alt=card.alt class=card.preload && 'magic-preload')
+          .card__title.instrument-serif-regular!= card.title
+          .card__descriptor.poppins-extrabold= card.desc
+        if card.hover
+          .prlx.mss-card-hover(data-path-paint data-tracker='true' data-trackerfrom='0' data-trackerto='1' data-trackeprecisionlevel='4' data-end='0' data-someonesborders=`.mss-span-${i + 2}`)
+            svg.desktopSvg(viewBox='0 0 475 600' preserveAspectRatio='none' class=card.hover.brown && 'brown-stroke')
+              path(d=card.hover.path)
+
+.mss-summary.poppins-extrabold
+  .mss-summary-elem.font-inherit
+    .mss-summary-elem-wrap.font-inherit Most companies lose 5–20% of their logistics budget, quietly and continuously.

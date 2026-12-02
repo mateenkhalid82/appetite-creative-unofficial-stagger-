@@ -1,0 +1,34 @@
+// Dark panel: corners round 0 -> 5em and it scales to 0.98 on the way in/out; inner wraps counter-scale 1.0204.
+.we-optimize-body { position: relative; float: left; height: 30vw; z-index: 9; width: 100%; }
+.we-optimize { position: absolute; top: 0; left: 0; float: left; width: 100%; transform-origin: 50% 0%; overflow: hidden; }
+.we-optimize-2 { position: relative; float: left; width: 100%; background-color: var(--brown-bg); transform-origin: 50% 100%; }
+.we-optimize-wrap { position: relative; float: left; width: 100%; color: var(--orange); box-sizing: border-box; margin: 5em var(--content-margins) 9em; }
+.we-optimize-wrap-2 { position: relative; float: left; width: 100%; }
+.we-optimize-h3 { position: relative; float: left; margin-left: var(--lft-x2); width: var(--w-x6); font-size: 7.7em; line-height: 0.9; }
+.we-optimize-h3 span video { object-fit: contain; width: 20em; position: absolute; top: 1.6em; right: 0; filter: contrast(1.19); }
+body.safari .we-optimize-h3 span video { filter: contrast(1.23) saturate(0.8); }
+
+// Loop + arrow drawn by scroll
+.we-opt-path, .we-opt-path-arrow { position: absolute; aspect-ratio: 1.104166666666667; width: 20em; bottom: -15em; left: 27em; }
+.we-opt-path svg, .we-opt-path-arrow svg { position: relative; width: 100%; height: 100%; }
+.we-opt-path svg path, .we-opt-path-arrow svg path { fill: none; }
+.arrow-path-tracker { position: absolute; left: 0; height: 9%; width: 20%; bottom: -9%; }
+
+.optimize-detailes { position: relative; float: left; margin-top: 15.5em; width: var(--w-x6); margin-left: var(--lft-x2); }
+.no-need { position: relative; float: left; color: var(--white); font-size: 2.3em; width: var(--w-x3); }
+.no-need li { font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; --start-delay: 0.3s; --translate-y: 3em; }
+.optimize-services { position: relative; float: right; color: var(--white); font-size: 1em; width: var(--w-x3); line-height: 1.1em; }
+.optimize-services li { font-family: inherit; font-size: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; text-transform: uppercase; --start-delay: 0s; --translate-y: 3em; }
+
+@media (orientation: portrait) {
+  .we-optimize { border-radius: 1.5em / 1.3em; }
+  .we-optimize-wrap { margin: 4em var(--content-margins) 9em; }
+  .we-optimize-h3 { margin-left: var(--lft-x1); width: var(--w-x7); font-size: 4.2em; }
+  .we-optimize-h3 span video { width: 15em; top: 3.3em; left: 7em; }
+  .optimize-detailes { margin-top: 3em; width: var(--w-x7); margin-left: var(--lft-x1); }
+  .no-need { font-size: 2.1em; width: var(--w-x4); }
+  .no-need li { margin-bottom: 0.6em; }
+  .optimize-services { width: var(--w-x7); line-height: 1.1em; text-align: right; font-size: 0.9em; margin-top: 2em; }
+  .optimize-services li { transform-origin: 100% 0%; }
+  .we-opt-path, .we-opt-path-arrow { aspect-ratio: 0.48; width: 10.5em; bottom: -20.5em; left: 15.7em; }
+}

@@ -1,0 +1,15 @@
+extends _layout
+
+block content
+  //- One tall wrapper, as on the live site: the hero body is sticky and sections 2-4 scroll over it.
+  .section-prlx.mainpage-hero
+    include sections/_hero
+    //- Transparent on purpose (section-pastel_ on the live site), so the pinned hero shows behind section 2's heading
+    .sub-section.section-pastel_
+      include sections/_problems
+      include sections/_optimize
+      include sections/_how-it-works
+  include sections/_who-its-for
+  include sections/_internally
+  include sections/_prefooter
+  include sections/_footer

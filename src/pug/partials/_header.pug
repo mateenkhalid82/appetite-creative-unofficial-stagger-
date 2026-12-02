@@ -1,0 +1,41 @@
+//- `act` marks the link to the current page (live: Y()); it gets pointer-events:none
+- const act = (href) => (href === path ? "act" : null)
+- const navItems = [['/#challenges', 'Logistics Challenges'], ['/#how-can-we-help', 'How can we help'], ['/#who-its-for', "Who it's for"], ['/#who-we-are', 'Who we are'], ['/#testimonials', 'Testimonials'], ['/contacts/', 'Contacts']]
+
+.navi-lang
+  .nl-echo#nlEcho
+  nav.nl-navbar#nlNavbar
+    .nl-bar
+      .nl-bar-left
+        button.nl-btn.nl-menu-btn.cursor-pointer.poppins-extrabold#nlMenuBtn(type='button' aria-expanded='false' aria-controls='nlDropdown')
+          span.nl-menu-border
+          span.nl-menu-bg
+            span
+          .nl-menu-txt-wrap
+            span.nl-label.nl-label-menu
+              span(data-btn='Menu') Menu
+            span.nl-label.nl-label-close
+              span(data-btn='Close') Close
+        .nl-lang-wrap
+          ul.nl-lang-list.lang-lang
+            li
+              a.cursor-pointer.poppins-extrabold(href=`/lv${path}` title='Latviski')
+                +pillParts('nl-lang', 'lv')
+            li.act
+              a.poppins-extrabold(href=path title='In english')
+                +pillParts('nl-lang', 'en')
+      .nl-logo
+        a.head-logo.cursor-pointer#head_logo(class=act('/') href='/' title='Ordix™ — We deliver logistics optimization')
+          +logo
+        .logo-video-hover.invisible
+          video#logo-video(muted playsinline)
+            source(src='/video/logo-animation.mov' type='video/mp4; codecs="hvc1"')
+            source(src='/video/logo-animation.webm' type='video/webm')
+      a.nl-btn.nl-audit-btn.cursor-pointer.poppins-extrabold(class=act('/request-an-audit/') href='/request-an-audit/')
+        +pillParts('nl-audit', 'Request an audit')
+    .nl-dropdown#nlDropdown(aria-hidden='true')
+      ul.nl-nav-list
+        each item in navItems
+          li(class=act(item[0]))
+            a.cursor-pointer.poppins-extrabold(class=act(item[0]) href=item[0])= item[1]
+              +squiggle

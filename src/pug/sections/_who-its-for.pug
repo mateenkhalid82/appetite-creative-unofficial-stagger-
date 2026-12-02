@@ -1,0 +1,37 @@
+//- Who It's For: giant letters, each sticky from a different height, land one by one with a bounce.
+//- Then the block pins for 280dvh while 5 nested scroll trackers deal the cards out like a hand of cards
+//- (each .wif-ctc-N.come-in changes only CSS variables; see _who-its-for.scss).
+- const wif = data.home.whoItsFor
+- const letters = ['W', 'h', 'o', ' ', 'I', 't', '’', 's', ' ', 'F', 'o', 'r']
+
+//- Five nested trackers; the innermost holds the cards
+mixin catcher(n)
+  div.prlx.wif-cards-track-catcher(class=`wif-ctc-${n}` data-someonesborders=`.wif-card-tracker-${n}` data-recovery-comein='up')
+    if n < 5
+      +catcher(n + 1)
+    else
+      each card in wif.cards
+        .wif-card-wrap
+          .wif-card-body
+            .wif-card-content
+              .wif-head.instrument-serif-regular!= card.head
+              .wif-card-desc.poppins-extrabold= card.desc
+
+.section-prlx.section-pastel.bb2
+  .section-wrap.section-with-standard-margins.who-its-for-section
+    .who-its-for-anchor#who-its-for
+    .who-its-for-h3.poppins-extrabold
+      each l in letters
+        .wif-letter-wrap
+          if l === ' '
+            .prlx.wif-letter &nbsp;
+          else
+            .prlx.wif-letter(data-begin='50%')= l
+    .prlx.wif-under-header
+      .prlx.wif-under-header-wrap
+        .wif-text-desc.poppins-extrabold!= wif.desc.join('<br><br>')
+        .wif-cards
+          +catcher(1)
+      .wif-cards-tracker
+        - for (let n = 1; n <= 5; n++)
+          .wif-card-tracker(class=`wif-card-tracker-${n}`)

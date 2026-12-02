@@ -1,0 +1,78 @@
+@keyframes card-unbounce {
+  0% { transform: scale3d(1, 1, 1) translate3d(0, 0, 0); animation-timing-function: ease-in; }
+  18% { transform: scale3d(1.09, 0.9, 1) translate3d(0, -1em, 0); animation-timing-function: var(--ease-bounce); }
+  100% { transform: scale3d(1, 1, 1) translate3d(0, -1em, 0); }
+}
+
+:root {
+  --hiw-card-height: var(--w-x3);
+  --hiw-cards-gap: 20vh;
+  --hiw-card-top: calc((var(--viewport-height) - var(--hiw-card-height)) / 2 + 1.5em);
+  --gap-before-first-card: calc(var(--viewport-height));
+}
+
+.how-it-works {
+  position: relative; float: left; width: 100%;
+  height: calc(var(--gap-before-first-card) + var(--hiw-card-height) * 4 + var(--hiw-cards-gap) * 4 + var(--hiw-card-top));
+  --font-height-coef: 1; margin-bottom: 24dvh;
+}
+.how-it-works-wrap { position: sticky; float: left; margin: 0 var(--content-margins); display: flex; align-items: center; top: var(--hiw-card-top); }
+.hiw-common { display: flex; margin-left: var(--lft-x2); width: var(--w-x3); height: var(--hiw-card-height); justify-content: space-between; flex-direction: column; }
+.hiw-h3 { font-size: 7.3em; line-height: 0.8; }
+.hiw-desc { font-size: 0.9em; width: var(--w-x2); }
+
+// Each wrap is taller than the last, so the sticky cards pin in order and stack (first card on top: z 4..1)
+.hiw-cards { position: relative; float: left; width: var(--hiw-card-height); counter-reset: card-no; }
+.hiw-card-wrap { position: absolute; width: 100%; height: calc(var(--hiw-card-height) + var(--hiw-cards-gap) + var(--gap-before-first-card)); top: 0; z-index: 4; counter-increment: card-no; }
+.hiw-card-wrap:nth-child(2) { height: calc((var(--hiw-card-height) + var(--hiw-cards-gap)) * 2 + var(--gap-before-first-card)); z-index: 3; }
+.hiw-card-wrap:nth-child(3) { height: calc((var(--hiw-card-height) + var(--hiw-cards-gap)) * 3 + var(--gap-before-first-card)); z-index: 2; }
+.hiw-card-wrap:nth-child(4) { height: calc((var(--hiw-card-height) + var(--hiw-cards-gap)) * 4 + var(--gap-before-first-card) + var(--hiw-card-top)); z-index: 1; }
+.hiw-card { position: sticky; width: 100%; height: var(--hiw-card-height); top: var(--hiw-card-top); color: var(--orange); }
+.hiw-card.come-in { animation: card-unbounce 0.9s var(--ease-spring-hard) both; }
+.hiw-card-body { position: absolute; width: 100%; height: 100%; top: 0; left: 0; background-color: var(--brown-bg); border-radius: 1.5em; overflow: hidden; }
+.hiw-card-body img { position: absolute; width: 100%; height: 100%; object-fit: cover; top: 0; left: 0; }
+.hiw-card-content {
+  position: relative; display: flex; flex-direction: column; width: 100%; height: 100%; box-sizing: border-box;
+  padding: calc(1.1em * var(--font-height-coef)) var(--content-margins); text-align: center; justify-content: end; row-gap: calc(1em * var(--font-height-coef));
+}
+.hiw-card-content::after { content: '(' counter(card-no, decimal-leading-zero) ')'; font-size: calc(0.7em * var(--font-height-coef)); }
+.hiw-head { font-size: calc(4em * var(--font-height-coef)); width: 100%; }
+.hiw-card-desc { width: 80%; margin-left: auto; margin-right: auto; font-size: calc(0.9em * var(--font-height-coef)); }
+
+// Brush that erases a card as the next one arrives
+.hiw-fader { position: absolute; width: 100%; height: 100%; top: 0; left: 0; }
+.hiw-fader svg { width: 100%; height: 100%; }
+.hiw-fader svg path { stroke: var(--orange); fill: none; }
+
+// Invisible scroll trackers
+.hiw-fader-tracker {
+  position: absolute; height: var(--hiw-card-height); width: 50%;
+  --to-card-from-bottom: calc(var(--viewport-height) - (var(--hiw-card-height) + var(--hiw-card-top)));
+  bottom: calc((var(--hiw-card-height) + var(--to-card-from-bottom)) * -1);
+}
+.hiw-tracker { position: absolute; width: 50%; top: 0; height: calc(var(--hiw-card-height) + var(--hiw-card-top)); }
+
+@media (min-aspect-ratio: 1220/520) and (orientation: landscape) {
+  :root { --hiw-card-height: calc(var(--w-x3) * 0.8); }
+  .how-it-works { --font-height-coef: 0.8; }
+}
+@media (orientation: portrait) {
+  :root { --hiw-card-height: var(--w-x6); --hiw-cards-gap: 20vh; --hiw-card-top: calc(var(--viewport-height) - var(--hiw-card-height) - var(--content-margins)); --gap-before-first-card: calc(var(--viewport-height)); }
+  .how-it-works { --font-height-coef: 0.8; --how-it-works-heading-height: 12.4em; --how-it-works-top: 5em; height: calc(var(--gap-before-first-card) + var(--hiw-card-height) * 4 + var(--hiw-cards-gap) * 4 + var(--how-it-works-heading-height)); }
+  .how-it-works-wrap { top: var(--how-it-works-top); }
+  .hiw-common { margin-left: var(--lft-x1); width: var(--w-x7); height: var(--how-it-works-heading-height); }
+  .hiw-h3 { font-size: 4.3em; text-align: center; }
+  .hiw-desc { width: var(--w-x7); font-size: 0.8em; text-align: center; }
+  .hiw-cards { width: 100%; }
+  .hiw-card-wrap { width: var(--hiw-card-height); left: 50%; transform: translate3d(-50%, 0, 0); }
+  .hiw-card-wrap:nth-child(4) { height: calc((var(--hiw-card-height) + var(--hiw-cards-gap)) * 4 + var(--gap-before-first-card)); }
+}
+@media (min-aspect-ratio: 650/980) and (orientation: portrait) {
+  :root { --hiw-card-height: var(--w-x5); --gap-before-first-card: 120vh; }
+  .how-it-works { --font-height-coef: 0.65; --how-it-works-heading-height: 11em; --how-it-works-top: 4em; }
+  .hiw-desc { font-size: 0.7em; }
+}
+@media (max-aspect-ratio: 650/1100) and (orientation: portrait) {
+  :root { --hiw-card-height: var(--w-x7); --gap-before-first-card: 120vh; }
+  .how-it-works { --font-height-coef: 0.9; }
+}

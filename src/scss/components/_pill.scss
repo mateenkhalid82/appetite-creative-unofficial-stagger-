@@ -1,0 +1,49 @@
+// The pill button used everywhere: ring + rising dome fill + text that rolls to a copy below.
+// $p = class prefix (e.g. mp-hero-cta -> .mp-hero-cta-border/-bg/-txt-wrap/-txt)
+@mixin pill-parts($p, $fill, $txt-hover, $border) {
+  .#{$p}-border { display: block; position: absolute; inset: 0; z-index: 3; border: 1.5px solid #{$border}; border-radius: 100px; pointer-events: none; }
+  .#{$p}-bg { display: block; position: absolute; inset: 0; z-index: 1; overflow: hidden; border-radius: inherit; pointer-events: none; }
+  .#{$p}-bg > span {
+    display: block; width: 100%; height: 100%; transform: translateY(105%); background: #{$fill}; border-radius: 50% 50% 0 0;
+    transition: transform 0.7s cubic-bezier(0.31, 0.88, 0.52, 1), border-radius 0.7s cubic-bezier(0.31, 0.88, 0.52, 1);
+  }
+  .#{$p}-txt > span { display: block; position: relative; transition: transform 0.8s cubic-bezier(0.17, 1, 0.32, 1); }
+  .#{$p}-txt > span::after { content: attr(data-btn); display: block; position: absolute; top: 220%; left: 0; color: #{$txt-hover}; }
+}
+@mixin pill-hover($p) {
+  @media (pointer: fine) {
+    &:hover { animation: mp-cta-squeeze 0.9s var(--ease-spring-mini) both; }
+    &:hover .#{$p}-bg > span { border-radius: 0; transform: translateY(0); transition-duration: 0.7s, 0.9s; }
+    &:hover .#{$p}-txt > span { transform: translateY(-220%); }
+  }
+  @media (hover: none) and (pointer: coarse) { .#{$p}-border { display: none; } }
+}
+
+// Hero / prefooter / footer CTA
+.mp-hero-cta {
+  position: relative; display: inline-block; overflow: visible; border-radius: 100px; padding: 1.2em 1.8em;
+  text-transform: uppercase; font-weight: 700; letter-spacing: 0.08em; line-height: 1; white-space: nowrap; cursor: pointer; text-decoration: none;
+  color: var(--white); background: var(--brown-bg); margin-left: calc(var(--lft-x4) - var(--lft-x2)); transition: background 0.2s;
+  font-size: var(--cta-btn-font-size); --cta-btn-font-size: 0.72rem;
+}
+@include pill-parts('mp-hero-cta', var(--pastel), var(--brown), var(--brown-bg));
+.mp-hero-cta-txt-wrap {
+  position: relative; display: block; overflow: hidden; border-radius: inherit;
+  margin: calc(-1.2 * var(--cta-btn-font-size)) calc(-1.8 * var(--cta-btn-font-size));
+  padding: calc(1.2 * var(--cta-btn-font-size)) calc(1.8 * var(--cta-btn-font-size));
+}
+.mp-hero-cta-txt { position: relative; display: block; z-index: 2; pointer-events: none; letter-spacing: -0.06em; }
+@media (pointer: fine) {
+  .mp-hero-cta:hover { background: var(--brown); animation: mp-cta-squeeze 0.9s var(--ease-spring-mini) both; }
+  .mp-hero-cta:hover .mp-hero-cta-bg > span { border-radius: 0; transform: translateY(0); transition-duration: 0.7s, 0.9s; }
+  .mp-hero-cta:hover .mp-hero-cta-txt > span { transform: translateY(-220%); }
+  .mp-hero-cta:hover .burst-line { animation: line-snake 0.25s cubic-bezier(0.52, 0.28, 0.94, 0.53) 0.25s forwards; }
+}
+
+// Orange "spark" lines either side of the CTA
+.burst-svg { position: absolute; top: 50%; transform: translateY(-50%); overflow: visible; pointer-events: none; width: 1.8em; height: 4.2em; }
+.burst-svg.left { right: calc(100% - 0.15em); }
+.burst-svg.right { left: calc(100% - 0.15em); }
+.burst-line { fill: none; stroke: var(--orange); stroke-width: 1.3; stroke-linecap: round; opacity: 0; }
+@media (min-width: 1600px) { .burst-line { stroke-width: 1.5; } }
+@media (min-width: 1800px) { .burst-line { stroke-width: 1.3; } }

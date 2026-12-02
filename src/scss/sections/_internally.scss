@@ -1,0 +1,31 @@
+.section-internally { padding-top: 5em; }
+.wndii-block { position: relative; float: left; width: var(--w-x6); margin-left: var(--lft-x2); text-align: center; margin-bottom: 15em; }
+.wndii-block img, .wndii-block video { width: var(--w-x4); height: auto; margin: auto; }
+.wndii-block video { filter: contrast(1) saturate(1.05) brightness(0.98); }
+body.ios .wndii-block video, body.ipad .wndii-block video,
+body.firefox .wndii-block video, body.windows .wndii-block video { filter: contrast(1) saturate(1.05) brightness(0.995); }
+.wndii-block h3 { font-size: 2.2em; line-height: 0.9; letter-spacing: -0.04em; margin-top: 1em; }
+
+.wndii-text { font-size: 1em; width: var(--w-x4); left: var(--lft-x2); margin-top: 3em; position: relative; float: left; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.wndii-item { position: relative; display: inline-block; font-size: 5.5em; line-height: 0.8em; margin-bottom: 0.6em; }
+.wndii-item-text { position: relative; opacity: 0.75; }
+
+// Orange hand-drawn underline (2px), drawn between 10% and 40% of the screen
+.wndii-underline { position: absolute; width: 100%; height: 1.7em; bottom: -0.7em; }
+.wndii-underline svg { width: 100%; height: 100%; }
+.wndii-underline svg path { fill: none; stroke: var(--orange); }
+.wndii-item:nth-child(2) .wndii-underline,
+.wndii-item:nth-child(3) .wndii-underline,
+.wndii-item:nth-child(5) .wndii-underline { width: 86%; left: 7%; }
+
+.wndii-summery { position: relative; float: left; text-align: center; font-size: 2.2em; line-height: 0.9; letter-spacing: -0.04em; width: var(--w-x3); left: calc(var(--lft-x2) + var(--lft-x2) / 2); margin-top: 1.5em; }
+
+@media (orientation: portrait) {
+  .wndii-block { width: var(--w-x7); margin-left: var(--lft-x1); margin-top: 10em; }
+  .wndii-block img, .wndii-block video { width: var(--w-x7); }
+  .wndii-block h3 { font-size: 2em; width: var(--w-x3); left: var(--lft-x3); position: relative; }
+  .wndii-text { width: var(--w-x6); left: calc(var(--lft-x2) / 2); }
+  .wndii-item { font-size: 3.1em; margin-bottom: 1em; }
+  .wndii-underline { height: 1.2em; bottom: -0.7em; }
+  .wndii-summery { width: var(--w-x5); left: calc(var(--lft-x2)); margin-top: 1em; }
+}

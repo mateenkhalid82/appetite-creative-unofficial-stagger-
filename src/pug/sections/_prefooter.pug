@@ -1,0 +1,71 @@
+//- One connected section on the live site: Who We Are (sticky, words pop in) -> dark Testimonials panel
+//- (rounded/scaled like "We optimize") -> prefooter guy video (plays scrolling down, resets scrolling up) -> big CTA.
+- const wa = data.home.whoWeAre
+- const ts = data.home.testimonials
+.section-prlx.prefooter-section
+  .who-we-are-h3-tracker
+  .who-we-are-lines-tracker
+    .who-we-are-lines-tracker2
+  .who-we-are-anchor#who-we-are
+
+  //- Who We Are
+  .sub-section._section-prlx.section-pastel.section-we-are
+    .section-wrap.section-with-standard-margins
+      .wa-block
+        .wa-photo
+          .wa-name.poppins-extrabold= wa.name
+        //- Split into words by JS; each word pops in (letter-whoWeAre-comein)
+        h3.prlx.poppins-extrabold(data-recovery-comein='up' data-someonesborders='.who-we-are-h3-tracker')= wa.heading
+        .prlx.wa-path(data-begin='20%' data-end='20%' data-path-paint data-tracker='true' data-trackerfrom='0' data-trackerto='1' data-trackeprecisionlevel='4' data-min-stroke='3' data-max-stroke='3' data-someonesborders='.who-we-are-lines-tracker')
+          svg.desktopSvg.orange-stroke(viewBox='0 0 245 376')
+            path(d=wa.loop.desktop)
+          svg.portraitSvg.orange-stroke(viewBox='0 0 100 352' style='display:none')
+            path(d=wa.loop.portrait)
+        .prlx.wa-arrow(data-begin='20%' data-end='20%' data-path-paint data-tracker='true' data-trackerfrom='0' data-trackerto='1' data-trackeprecisionlevel='4' data-min-stroke='3' data-max-stroke='3' data-someonesborders='.who-we-are-lines-tracker2')
+          svg.desktopSvg.orange-stroke(viewBox='0 0 245 376')
+            path(d=wa.arrow.desktop)
+          svg.portraitSvg.orange-stroke(viewBox='0 0 100 352' style='display:none')
+            path(d=wa.arrow.portrait)
+        .wa-text.instrument-serif-regular= wa.text
+
+  //- Testimonials
+  .prlx.testimonials-body#testimonials
+    .prlx.testimonials-outer(data-enduptotop='true' data-end='70%' data-borderradiusfrom='0em' data-borderradius='5em' data-scale='0.98, 0.98, 1' data-reverse='true' data-portrait='false')
+      .prlx.testimonials-outer-2(data-beginfrombottom='true' data-borderradiusfrom='0em' data-borderradius='5em' data-scale='0.98, 0.98, 1' data-someonesborders='.testimonials-outer' data-portrait='false')
+        //- `_prlx` = scaling switched off on the live site
+        ._prlx.testimonials-wrap(data-enduptotop='true' data-end='70%' data-scale='1.0204, 1.0204, 1' data-reverse='true' data-someonesborders='.testimonials-outer' data-portrait='false')
+          ._prlx.testimonials-wrap-2(data-beginfrombottom='true' data-scale='1.0204, 1.0204, 1' data-someonesborders='.testimonials-outer' data-portrait='false')
+            h3.testimonials-h3.poppins-extrabold
+              | #{ts.heading}#{' '}
+              span
+              | #{' '}Us
+              .yoga
+            .testimonials-container.swiper(data-custom-scroll-axis='horizontal')
+              .prlx.swiper-wrapper(data-recovery-comein='up')
+                .testimonials-card-blank.swiper-slide
+                each card in ts.cards
+                  .testimonials-card.swiper-slide
+                    .testimonials-card2
+                      .testimonials-card-wrap
+                        //- Photo revealed through a brush-stroke mask on hover (js/sections/testimonials.js)
+                        .testimonials-card__photo(data-mask=card.mask && JSON.stringify(card.mask))
+                          img(src=card.photo alt='')
+                        .testimonials-card__header
+                          p.testimonials-card__name.instrument-serif-regular= card.name
+                          p.testimonials-card__role.instrument-serif-regular= card.role
+                        .testimonials-card__bottom
+                          .testimonials-card__indicator.poppins-extrabold= card.quote
+                          .testimonials-card__number
+
+    //- Prefooter guy: plays when scrolled into going down, rewinds when you scroll back up past it
+    .prlx.prefooter-guy(data-prefooter-reset)
+      video.prlx.magic-preload#prefooter-guy(data-prefooter muted playsinline preload='auto' fetchpriority='high' data-someonesborders='.prefooter-guy-tracker')
+        source(src='/video/prefooter4.mov' type='video/mp4; codecs="hvc1"')
+        source(src='/video/prefooter4.webm' type='video/webm')
+      .prefooter-guy-tracker
+
+  .prefooter-button-body.sub-section.section-pastel
+    .prefooter-button
+      .prefooter-button-wrap
+        .button-guy
+        +cta('Request an audit', '/request-an-audit/')(class='prefooter-cta')

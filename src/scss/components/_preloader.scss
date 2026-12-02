@@ -1,0 +1,43 @@
+.loader-layout { position: fixed; width: 100%; top: 0; left: 0; overflow: hidden; z-index: 20; color: var(--pastel); height: var(--viewport-height); }
+body.dataLoaded .loader-layout { pointer-events: none; }
+.loader-wrapper1 { position: relative; width: 100%; height: 100%; top: 0; left: 0; overflow: hidden; color: var(--brown); }
+
+// Three blobs, each 3 screen-heights wide; brown one is extended to the right edge by ::after
+.preloader-background { position: relative; float: left; width: 100%; overflow: hidden; --preloader-height: var(--viewport-height); height: var(--preloader-height); transform-origin: 50% 50%; }
+.pbg { position: absolute; top: 0; left: 0; height: var(--preloader-height); width: calc(3 * var(--preloader-height)); transform: translateX(calc(var(--preloader-height) * -0.501)); }
+.pbg-1::after {
+  content: ''; position: absolute; top: 0; height: var(--preloader-height);
+  --width-addon: calc(100vw - var(--preloader-height) * 2.5 + var(--scrollbar-width) + 2px);
+  width: var(--width-addon); right: calc(var(--width-addon) * -1 + 2px); background-color: var(--brown-bg);
+}
+.pbg svg { fill: var(--brown-bg); }
+.pbg-2 svg { fill: var(--orange); }
+.pbg-3 svg { fill: var(--white); }
+
+// First visit: running man on an orange bar, big counter
+.loader-only-first-time { position: absolute; width: 100%; height: 100%; top: 0; left: 0; color: var(--brown); --video-height: 50vmin; }
+.loader-first-time-bg { position: absolute; width: 100%; height: 100%; top: 0; left: 0; }
+.lm-pic { position: absolute; width: 100%; height: 100vh; left: 50%; top: 50%; transform: translate3d(-50%, -50%, 0); overflow: hidden; }
+.lm-pic-wrapper { position: absolute; width: 100%; top: calc(50% + var(--video-height) / 2); left: 0; }
+.lm-pic-wrapper2 { position: absolute; width: 100%; transform: translate3d(0, -50%, 0); height: 0.5vw; top: 50%; }
+.lm-logo-1 { position: absolute; width: 100%; height: 100%; top: 0; left: 0; transform: translateX(-100%); transition: transform linear 0.3s; }
+.lmProgressBar-bar-body { position: absolute; width: 100%; height: 100%; top: 0; left: 0; background-color: var(--orange); }
+.lm-loadin-text { position: absolute; text-align: center; bottom: 1.3vh; left: 0; width: 100%; font-size: var(--font-size); display: flex; justify-content: center; gap: 20px; }
+.lm-loadin-text2 { bottom: 0; right: 0; width: auto; text-align: right; left: auto; }
+.lm-lt-progress { position: relative; display: inline-block; color: var(--orange); }
+.lm-lt-progress2 { position: absolute; display: inline-block; color: var(--orange); font-size: 4em; right: -0.1em; }
+.preloader-allpages { position: absolute; width: 100%; height: 100%; left: 0; top: 0; }
+// Repeat visits (class set in <head> before first paint): small counter instead of the running man
+.ordix-visited #loaderFirstTimeLoad { display: none; }
+.ordix-visited #preloaderAllpages { opacity: 1; visibility: visible; }
+.lm-lt-anim { position: absolute; right: calc(var(--video-height) * -0.2); }
+.lm-video-container { position: relative; float: left; --video-correction-top: 0.4em; transform: translate3d(0, calc(-1 * var(--video-height) - var(--video-correction-top)), 0); }
+.lm-lt-anim video { position: relative; float: left; width: calc(var(--video-height) * 1.01626); height: var(--video-height); }
+
+@media (orientation: portrait) {
+  .lm-loadin-text { bottom: 0.9vh; }
+  .lm-video-container { --video-correction-top: 0.1em; }
+  .loader-only-first-time { --video-height: 55vmin; }
+  .lm-pic-wrapper2 { height: 1.5vw; }
+  .lm-lt-progress2 { font-size: 3.5em; top: 0.15em; }
+}

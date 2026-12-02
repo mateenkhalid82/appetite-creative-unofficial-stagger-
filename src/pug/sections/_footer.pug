@@ -1,0 +1,57 @@
+//- Footer: orange block whose top corners round 0 -> 3.5em as it scrolls in, while a dark-brown brush stroke
+//- paints across it (the orange then only shows as text/logo). Later: footer.php.
+- const f = data.home.footer
+.section-prlx.section-brown.mp-footer.prlx(data-enduptotop='true' data-end='70%' data-borderradiusfrom='0em' data-borderradius='3.5em' data-portrait='false')
+  .prlx.footer-bg(data-path-paint data-tracker='true' data-trackerfrom='0' data-trackerto='1' data-min-stroke='10' data-max-stroke='130' data-trackeprecisionlevel='4' data-begin='10%' data-end='-5%' data-someonesborders='.mp-footer')
+    svg.desktopSvg.brown-bg-stroke(viewBox='0 0 1320 670' preserveAspectRatio='none' style='transform:rotate3d(0,0,1,180deg)')
+      path(d=f.bg.desktop)
+    svg.portraitSvg.brown-bg-stroke(viewBox='0 0 475 800' preserveAspectRatio='none' style='transform:rotate3d(0,0,1,180deg); display:none')
+      path(d=f.bg.portrait)
+
+  .section-wrap.section-with-standard-margins.mp-footer-grid
+    img.magic-preload(src='/img/ordix-logo.svg' style='display: none;' alt='')
+    .mpf-logo-wrap
+      a.mpf-logo.cursor-pointer(href='/' title='Ordix')
+        +logo
+      //- Hidden on the live site too
+      +cta('Request an audit', '/request-an-audit/')(class='mpf-footer-cta' style='opacity: 0; pointer-events: none')
+
+    .mpf-contacts
+      h4.mpf-section-title.instrument-serif-regular Contacts
+      each c in f.contacts
+        a.poppins-extrabold.cursor-pointer.mpf-link.underlined-link(href=c.href) #{c.label}#{' '}
+          +squiggle
+
+    .mpf-company
+      h4.mpf-section-title.instrument-serif-regular Company details
+      .mpf-company-name.poppins-extrabold= f.company.name
+      .mpf-company-table.poppins-extrabold
+        each row in f.company.rows
+          if row
+            span.mpf-ct-label= row[0]
+            span.mpf-ct-val= row[1]
+          else
+            span.mpf-ct-spacer
+
+    .mpf-social
+      h4.mpf-section-title.instrument-serif-regular Social networks
+      each s in f.social
+        a.poppins-extrabold.cursor-pointer.mpf-link.underlined-link(href=s.href target='_blank' rel='noopener') #{s.label}#{' '}
+          +squiggle
+      br
+      br
+      br
+      h4.mpf-section-title.instrument-serif-regular Cookies
+      a.cursor-pointer.mpf-link.poppins-extrabold.underlined-link(href='/cookies/') Cookies policy#{' '}
+        +squiggle
+      //- Opens the cookie banner's settings panel
+      a.cursor-pointer.mpf-link.gdpr_settings.poppins-extrabold.underlined-link Cookie settings#{' '}
+        +squiggle
+
+    .mpf-bottom.poppins-extrabold
+      .mpf-copyright= f.copyright
+      .mpf-madeby
+        | Made by
+        br
+        a.cursor-pointer.mpf-link.underlined-link(href=f.madeBy.href target='_blank' rel='noopener') #{f.madeBy.label}#{' '}
+          +squiggle

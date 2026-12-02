@@ -1,0 +1,32 @@
+//- How It Works: heading pinned left, 4 dark cards stack on the right. Each card untwists (±20°) and lands with a
+//- bounce; a thick orange brush erases it (progress 1 -> 0) as the next one comes. The last card has no motion of its own.
+mixin hiwCardInner(card, i)
+  img(src=card.img alt=card.alt)
+  .hiw-card-content
+    .hiw-head.instrument-serif-regular!= card.head
+    .hiw-card-desc.poppins-extrabold= card.desc
+  .prlx.hiw-fader(data-begin='10%' data-end='0%' data-path-paint data-tracker='true' data-trackerfrom='1' data-trackerto='0' data-trackeprecisionlevel='4' data-min-stroke='12' data-max-stroke='100' data-someonesborders=`.hiw-fader-tracker-${i + 1}`)
+    svg.desktopSvg(viewBox='0 0 475 475' preserveAspectRatio='none')
+      path(d=card.path)
+
+- const hiw = data.home.howItWorks
+.how-it-works
+  .how-it-works-wrap
+    .hiw-common
+      h3.hiw-h3.poppins-extrabold How It Works
+      .hiw-desc.poppins-extrabold= hiw.desc
+  .hiw-cards
+    each card, i in hiw.cards
+      - const last = i === hiw.cards.length - 1
+      .hiw-card-wrap
+        unless last
+          .hiw-fader-tracker(class=`hiw-fader-tracker-${i + 2}`)
+            .hiw-tracker(class=`hiw-tracker-${i + 1}`)
+        if last
+          .hiw-card
+            .hiw-card-body
+              +hiwCardInner(card, i)
+        else
+          .prlx.hiw-card(data-someonesborders=`.hiw-fader-tracker-${i + 2}` data-recovery-comein='up')
+            .prlx.hiw-card-body(data-end='0' data-rotate=`0,0,1,${card.rotate}` data-someonesborders=`.hiw-tracker-${i + 1}`)
+              +hiwCardInner(card, i)

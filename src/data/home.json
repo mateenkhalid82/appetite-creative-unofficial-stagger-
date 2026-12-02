@@ -1,0 +1,316 @@
+{
+  "problems": [
+    {
+      "rotate": 15,
+      "rotateClass": "rotate-15",
+      "img": "/img/problem1_2.avif",
+      "alt": "Trucks leave partially empty",
+      "preload": true,
+      "title": "Trucks leave<br> partially empty",
+      "desc": "You pay for full transport capacity while shipping unused space. Low load efficiency directly increases your cost per unit.",
+      "hover": {
+        "brown": false,
+        "path": "M-1.94,575.89c61.12,11.99,195.88,23.52,303.61,2.64c82.34-15.96,149.78-54.97,146.53-80.52c-4.14-32.56-170-55.69-245.53-54.12c-62.41,1.29-192.15,28.3-192.73,43.56c-0.58,15.2,111.63,39.34,187.45,43.56c122.56,6.82,166.62-22.24,187.45-35.64c9.41-6.05,72.93-46.92,66-87.12c-5.48-31.81-66.65-49.8-225.73-84.48c-55.82-12.17-125.11-21.6-168.97,6.6c-7.12,4.58-35.03,22.52-31.68,38.28c7.13,33.6,149.56,25.66,231.01,21.12c105.38-5.87,138.54-19.43,162.37-44.88c6.89-7.37,37.62-40.2,31.68-76.56c-11.37-69.65-151.12-114.93-264.01-93.72c-76.26,14.33-160.95,41.67-155.77,60.72c3.58,13.16,56.32,27.68,204.61,29.04c89.11,0.82,125.1-0.66,165.01-27.72c11.71-7.94,54.12-36.7,52.8-72.6C449.79,99.54,307.22,36.7,182.87,45.22C108.64,50.31,20.5,53.14,21.82,99.34c2.64,58.08,160.62,30.46,204.61,30.36C359.62,129.41,390.18,83.98,402,74.26c15.14-12.45,38.54-31.69,34.32-48.84C427.86-8.96,314.75-8.93,236.99-8.9C173.27-8.88,102.95-4.51,27.1,6.94"
+      }
+    },
+    {
+      "rotate": -10,
+      "rotateClass": "rotate-minus-10",
+      "img": "/img/problem2_2.avif",
+      "alt": "Overpayment for packaging",
+      "preload": true,
+      "title": "Overpayment<br> for packaging",
+      "desc": "Standard packaging is rarely optimized for transport economics. Small inefficiencies scale into significant recurring costs.",
+      "hover": {
+        "brown": true,
+        "path": "M-20.42,591.73c0,0,187.45-26.4,307.57-31.68c59.48-2.61,176.89-9.24,168.97-26.4c-13.86-30.03-97.68-21.44-191.41-26.64c-93.72-5.2-248.32-18.24-253.45-44.64c-9.24-47.52,87.78-28.56,109.57-31.68s157.86,14.63,205.93,7.92c52.14-7.28,135.84-4.35,133.33-30.36c-3.96-40.92-48.18-44.12-105.61-46.2c-57.42-2.08-163.69-7.88-225.07-8.92s-84.48-7.28-91.08-26c-6.6-18.72,187.07-43.98,233.65-38.47c81.8,9.68,203.67-10.32,186.79-33.54c-21.12-29.04-77.88-42.24-238.27-26.77c-93.57,9.02-199.94,11.94-205.27-12.48c-11.88-54.47,168.31-59.19,224.41-57.11c56.1,2.08,204.51-10.15,211.21-29.04c12.54-35.35-149.83-37.04-203.29-42.24S8.62,97.32,5.32,70.29S164.39,40.42,243.59,37.3c63.36-2.5,201.82-12.65,241.57-21.12"
+      }
+    },
+    {
+      "rotate": 15,
+      "rotateClass": "rotate-15",
+      "img": "/img/problem3_3.avif",
+      "alt": "Inefficent pallet usage",
+      "preload": true,
+      "title": "Inefficent<br> pallet usage",
+      "desc": "Poor stacking logic reduces load density and increases shipments. More pallets mean more transport, handling, and storage expenses.",
+      "hover": {
+        "brown": false,
+        "path": "M-1.94,575.89c61.12,11.99,195.88,23.52,303.61,2.64c82.34-15.96,149.78-54.97,146.53-80.52c-4.14-32.56-170-55.69-245.53-54.12c-62.41,1.29-192.15,28.3-192.73,43.56c-0.58,15.2,111.63,39.34,187.45,43.56c122.56,6.82,166.62-22.24,187.45-35.64c9.41-6.05,72.93-46.92,66-87.12c-5.48-31.81-66.65-49.8-225.73-84.48c-55.82-12.17-125.11-21.6-168.97,6.6c-7.12,4.58-35.03,22.52-31.68,38.28c7.13,33.6,149.56,25.66,231.01,21.12c105.38-5.87,138.54-19.43,162.37-44.88c6.89-7.37,37.62-40.2,31.68-76.56c-11.37-69.65-151.12-114.93-264.01-93.72c-76.26,14.33-160.95,41.67-155.77,60.72c3.58,13.16,56.32,27.68,204.61,29.04c89.11,0.82,125.1-0.66,165.01-27.72c11.71-7.94,54.12-36.7,52.8-72.6C449.79,99.54,307.22,36.7,182.87,45.22C108.64,50.31,20.5,53.14,21.82,99.34c2.64,58.08,160.62,30.46,204.61,30.36C359.62,129.41,390.18,83.98,402,74.26c15.14-12.45,38.54-31.69,34.32-48.84C427.86-8.96,314.75-8.93,236.99-8.9C173.27-8.88,102.95-4.51,27.1,6.94"
+      }
+    },
+    {
+      "rotate": -20,
+      "rotateClass": "rotate-minus-20",
+      "img": "/img/problem4_2.avif",
+      "alt": "Inefficent pallet usage",
+      "preload": true,
+      "title": "Excess<br> printed materials",
+      "desc": "Paper documents add hidden administrative and processing costs. They slow down workflows and increase error risk.",
+      "hover": {
+        "brown": true,
+        "path": "M-20.42,591.73c0,0,187.45-26.4,307.57-31.68c59.48-2.61,176.89-9.24,168.97-26.4c-13.86-30.03-97.68-21.44-191.41-26.64c-93.72-5.2-248.32-18.24-253.45-44.64c-9.24-47.52,87.78-28.56,109.57-31.68s157.86,14.63,205.93,7.92c52.14-7.28,135.84-4.35,133.33-30.36c-3.96-40.92-48.18-44.12-105.61-46.2c-57.42-2.08-163.69-7.88-225.07-8.92s-84.48-7.28-91.08-26c-6.6-18.72,187.07-43.98,233.65-38.47c81.8,9.68,203.67-10.32,186.79-33.54c-21.12-29.04-77.88-42.24-238.27-26.77c-93.57,9.02-199.94,11.94-205.27-12.48c-11.88-54.47,168.31-59.19,224.41-57.11c56.1,2.08,204.51-10.15,211.21-29.04c12.54-35.35-149.83-37.04-203.29-42.24S8.62,97.32,5.32,70.29S164.39,40.42,243.59,37.3c63.36-2.5,201.82-12.65,241.57-21.12"
+      }
+    },
+    {
+      "rotate": 20,
+      "rotateClass": "rotate-20",
+      "img": "/img/problem5_2.avif",
+      "alt": "Inefficent pallet usage",
+      "preload": false,
+      "title": "Manual,<br> paperbased processes",
+      "desc": "Operational time is spent on repetitive coordination and approvals. Manual steps reduce visibility and limit scalability.",
+      "hover": null
+    }
+  ],
+  "optimize": {
+    "noNeed": [
+      "No need to change carriers.",
+      "No complex IT implementation.",
+      "No disruption to your business."
+    ],
+    "services": [
+      "( Packaging efficency )",
+      "( Pallet optimization )",
+      "( Truck load maximization )",
+      "( Backhaul and partial-load utilization )",
+      "( Digitalization of documentation )",
+      "( Shipment and warehouse processes )"
+    ],
+    "loop": {
+      "desktop": "M28.11,11.81c0,0,59.16-17.94,104.96-3.31c38.44,12.28,46.25,42.2,47.93,66.12c2.47,35.14-36.4,45.3-50,26.56c-12.78-17.62,8.91-40.26,39.84-40.8c26.63-0.46,37.71,12.08,40.26,26.84c3.4,19.66-9.15,50.92-62.48,55.88c-56.76,5.29-73.48-29.92-60.28-60.28s77.22-55.44,118.81-42.9s66,46.42,51.48,87.78c-13.79,39.28-67.76,55.44-127.39,43.56C71.65,159.4,21.9,145.31,7.16,175.23c-15.17,30.79,11.88,62.04,11.88,62.04",
+      "portrait": "M1.16,3.34c0,0,18.33-4.24,35.76,4.48c15.84,7.92,25.99,18.75,30.94,33.12c4.58,13.29,4.8,28.14-7.84,34.86c-17.21,9.15-36.15-9.02-22.88-23.53c11.76-12.85,34.27-6.2,42.56,7.18c12.56,20.27-0.95,40.32-19.47,46.2C41.72,111.52,9.69,100.19,6.44,70c-3.97-36.9,31.02-56.1,59.4-51.48s42.24,25.08,43.56,48.84c1.32,23.76-0.99,179.2-0.99,179.2"
+    },
+    "arrow": {
+      "desktop": "M1.66,232.87c0,0,17.73,5.41,18.04,5.28c0.31-0.13,0.88-18.92,0.88-18.92",
+      "portrait": "M96.21,233.79c0,0,11.7,14.02,12.34,14.11s10.43-14.99,10.43-14.99"
+    }
+  },
+  "howItWorks": {
+    "desc": "First, we analyze your current logistics processes from packaging and pallet usage to transport and documentation. Then we idenvtify inefficiencies and design practical improvements that can be implemented quickly, delivering measurable savings without disrupting operations.",
+    "cards": [
+      {
+        "img": "/img/how-it-works1.png",
+        "alt": "Analysis",
+        "head": "Analysis",
+        "desc": "We examine your actual shipments, routes, packaging, and documentation flow.",
+        "rotate": 20,
+        "path": "M201.02-2.93C304.98,70.34,421.9,71.16,415.86,97.07c-16.85,72.23-339.56,45-335.63-51.48c1.98-48.51,90,12.64,161.38,39.6c89.1,33.66,155.17,60.33,164.35,85.14c13.52,36.55-120.15,71.93-240.58,66.33C68.4,232.15-17.73,166.69-6.89,141.62c12.83-29.68,108.23,21.27,213.85,42.57c115.37,23.27,238.25,45.67,247.51,65.34c19.14,40.67-470.33,70.38-455.39,20.07c5.35-18.01,478.35,43.89,480.68,70.2c3.41,38.43-446.07,166.15-478.04,66.58c-24.22-75.42,465.61-21.75,469.19,10.25c2.6,23.2-84.76,115.06-469.89,92.2"
+      },
+      {
+        "img": "/img/how-it-works2.png",
+        "alt": "Loss identification",
+        "head": "Loss<br> identification",
+        "desc": "We highlight specific inefficiencies in measurable numbers.",
+        "rotate": -20,
+        "path": "M270.96-2.93C167,70.34,50.07,71.16,56.12,97.07c16.85,72.23,339.56,45,335.63-51.48c-1.98-48.51-90,12.64-161.38,39.6c-89.1,33.66-155.17,60.33-164.35,85.14c-13.52,36.55,120.15,71.93,240.58,66.33c96.98-4.51,183.11-69.97,172.27-95.04c-12.83-29.68-108.23,21.27-213.85,42.57c-115.37,23.27-238.25,45.67-247.51,65.34c-19.14,40.67,470.33,70.38,455.39,20.07c-5.35-18.01-478.35,43.89-480.68,70.2c-3.41,38.43,446.07,166.15,478.04,66.58c24.22-75.42-465.61-21.75-469.19,10.25c-2.6,23.2,84.76,115.06,469.89,92.29"
+      },
+      {
+        "img": "/img/how-it-works3.png",
+        "alt": "Optimization plan",
+        "head": "Optimization plan",
+        "desc": "We propose realistic improvements without breaking your existing system.",
+        "rotate": 20,
+        "path": "M183.2-16.79c232.66,11.88,326.72,150.49,307.9,169.3c-29.54,29.54-345.53-86.13-326.72-114.85c25.78-39.34,291.07,109.9,288.1,173.26C449.2,281.2,14.89,135.68,53.5,88.16c43.72-53.81,395.03,200.98,400.97,245.53c5.94,44.55-456.41-103.95-425.72-146.53c10.99-15.24,431.33,198.33,430.67,224.74c-0.99,39.6-471.26-21.78-467.3-117.82c3.26-79.14,446.75,132.96,439.58,164.35c-5.2,22.76-248.5-0.99-452.45-40.59"
+      },
+      {
+        "img": "/img/how-it-works4.png",
+        "alt": "Implementation",
+        "head": "Implementation",
+        "desc": "We support execution and help secure measurable results.",
+        "rotate": null,
+        "path": "M270.96-2.93C167,70.34,50.07,71.16,56.12,97.07c16.85,72.23,339.56,45,335.63-51.48c-1.98-48.51-90,12.64-161.38,39.6c-89.1,33.66-155.17,60.33-164.35,85.14c-13.52,36.55,120.15,71.93,240.58,66.33c96.98-4.51,183.11-69.97,172.27-95.04c-12.83-29.68-108.23,21.27-213.85,42.57c-115.37,23.27-238.25,45.67-247.51,65.34c-19.14,40.67,470.33,70.38,455.39,20.07c-5.35-18.01-478.35,43.89-480.68,70.2c-3.41,38.43,446.07,166.15,478.04,66.58c24.22-75.42-465.61-21.75-469.19,10.25c-2.6,23.2,84.76,115.06,469.89,92.29"
+      }
+    ]
+  },
+  "whoItsFor": {
+    "desc": [
+      "Our services are designed for companies whose operations depend on regular shipments, efficient packaging, and structured logistics processes.",
+      "We work especially well with cosmetic producers, medicine and pharmaceutical product companies, furniture manufacturers, building material suppliers, and food producers — businesses where logistics efficiency directly impacts margins."
+    ],
+    "cards": [
+      {
+        "head": "Cosmetics producers",
+        "desc": "Optimizing packaging sizes, pallet layouts, and shipment planning to reduce transport costs while maintaining product protection and brand standards."
+      },
+      {
+        "head": "Medicne & Pharmaceutical Companies",
+        "desc": "Improving packaging efficiency, documentation workflows, and shipment planning while maintaining strict regulatory and handling requirements."
+      },
+      {
+        "head": "Furniture Manufacturers",
+        "desc": "Increasing load density and optimizing packaging to transport more products per shipment, reducing logistics costs and improving delivery efficiency."
+      },
+      {
+        "head": "Building Material Suppliers",
+        "desc": "Optimizing pallet usage, load planning, and transport efficiency for heavy and bulky materials where logistics costs directly affect margins."
+      },
+      {
+        "head": "Food <br>Producers",
+        "desc": "Improving pallet layouts, packaging formats, and shipment planning to maximize transport efficiency while maintaining product safety."
+      }
+    ]
+  },
+  "internally": {
+    "video": "/video/why-not-do-it.mp4",
+    "heading": "So, why not do it internally?",
+    "items": [
+      {
+        "text": "No time",
+        "underline": "M1.01,4.15c13.3,1.39,21.16-1.33,36.26-1.87C58.22,1.53,62.69,5.73,77.2,5.22c15.79-0.55,29.38-2.94,36.66-3.08c11.4-0.23,18.96,2.69,34.68,1.97"
+      },
+      {
+        "text": "No outside benchmark",
+        "underline": "M2.98,6.69C5.46,5.59,8.42,3.3,13.37,3.11s2.81,3.53,9.88,3.57s9.09-3.48,13.69-3.45s5.41,2.67,12.83,2.71S56.16,2.65,65,2.48c8.84-0.18,8.82,3.57,15.54,3.6c6.72,0.03,5.79-2.84,13.22-3.24c7.43-0.4,7.29,3.34,11.89,3.58s7.44-2.61,15.22-3.45s6,3.11,11.3,3.36c5.3,0.25,10.27-3.92,14.52-4.34"
+      },
+      {
+        "text": "Too close to the process",
+        "underline": "M1.73,7.96c-0.04,0.1,38.35-5.28,53.3-5.78c17.49-0.58,52.2,1.08,44.28,4.54S79.5,8.56,76.86,7.11C74.22,5.67,85,4.04,99.52,2.31s48.84,1.73,48.84,1.73"
+      },
+      {
+        "text": "Urgent work always wins",
+        "underline": "M2.56,8.29c0,0,16.63-3.2,23.93-4.29c11.06-1.65,24.7-2.37,25.96-2.41c0.04,0,0.04,0.05,0.01,0.06L38.61,7.88c-0.05,0.03-0.03,0.11,0.03,0.1c3.54-0.8,21.08-4.02,37.91-4.35c12.21-0.24,19.4,1.29,30.2,0.66c12.46-0.72,36.65-2.76,36.65-2.76"
+      },
+      {
+        "text": "Hidden inefficiencies stay hidden",
+        "underline": "M1.01,4.15c13.3,1.39,21.16-1.33,36.26-1.87C58.22,1.53,62.69,5.73,77.2,5.22c15.79-0.55,29.38-2.94,36.66-3.08c11.4-0.23,18.96,2.69,34.68,1.97"
+      }
+    ],
+    "summary": "That is why an external perspective often finds savings internal teams miss."
+  },
+  "whoWeAre": {
+    "name": "CEO, Ineta Pelše",
+    "heading": "Who we are",
+    "text": "We are a team focused on practical logistics optimization and measurable efficency. The driving force behind the company is founder and CEO Ineta Pelše, whose experience and leadership shape the strategies that turn operational complexity into tangible savings.",
+    "loop": {
+      "desktop": "M164.15,2.76c0,0,37.97,0.22,62.04,35.64c34.98,51.48,24.64,177.11-142.57,173.59c-125.07-2.63-89.76-102.52-4.62-108.25c81.95-5.51,145.48,25.4,154.45,130.69c8.58,100.76-124.09,133.33-124.09,133.33",
+      "portrait": "M36.68,1.09c0,0,23.22,5.73,43.48,33.4c18.04,24.64,12.06,65.1-16.83,81.29c-25.52,14.3-65.96-13.53-45.21-44.33C39.9,39.11,81.04,58.69,92.7,89.27c9.97,26.14,8.14,67.98-21.34,98.78c-25.82,26.98-47.52,34.32-55.88,80.52c-7.67,42.38-0.44,80.08-0.44,80.08"
+    },
+    "arrow": {
+      "desktop": "M118.94,353.9c0,0-10.75,13.55-10.67,14.19c0.08,0.64,15.95,6.27,15.95,6.27",
+      "portrait": "M1.99,336.52c0,0,12.69,13.46,13.16,13.43c0.47-0.03,10.02-16.08,10.02-16.08"
+    }
+  },
+  "testimonials": {
+    "heading": "What Clients Say About Working With",
+    "cards": [
+      {
+        "photo": "/img/cat_586/member_4.jpg",
+        "name": "Marcus Heide",
+        "role": "Head of Supply Chain, Kühne AG",
+        "quote": "Working with Ordix reshaped how we think about route planning. We cut annual logistics costs by 11% in the first year, savings that went directly into expanding our last-mile coverage in Eastern Europe. The system paid for itself within eight months.",
+        "mask": {
+          "child": 2,
+          "path": "M-49.12,147.31c52.94-48.86,81.38-104.79,96.4-127C73.58-18.61-0.86,276.79-8.88,328.13c-5.82,37.26-22.44,96.7-18.53,93.03c3.91-3.67,31.31-59.93,56.5-111.23c25.19-51.3,65.02-161.72,90.38-215.56s35.64-83.44,37.62-80.52c1.98,2.92,6.1,7.85-6.6,79.2C137.79,164.4,84.41,317.6,71.95,392.7c-24.42,87.12-14.83,98.11-13.86,99.66c1.62,2.6,49.42-115.07,50.16-116.83c35.7-84.04,58.92-141.76,95.7-227.71s53.8-127.3,60.06-137.95c1.97-3.34,24.89-40.08,23.76-24.42c-0.41,5.68-15.12,80.23-33,166.33c-17.88,86.1-40.92,187.45-40.92,187.45s-31.02,120.79-23.1,121.45c9.9,1.32,34.12-54.48,62.7-128.71C282.04,257.75,375.67,1.97,388.76,7.24c13.1,5.28-79.52,439.66-77.14,484.15c2.38,44.49,106.1-156.65,134.56-216.17",
+          "viewBox": "0 0 400 462",
+          "minStroke": 1,
+          "maxStroke": 109,
+          "duration": 0.6
+        }
+      },
+      {
+        "photo": "/img/cat_586/member_3.jpg",
+        "name": "Elena Makinen",
+        "role": "Business Process Lead, ABC logistics",
+        "quote": "I was skeptical about yet another optimization platform, but the integration was seamless and the analytics are genuinely useful. We identified two redundant carrier contracts in the first audi, eliminating them saved us €38,000 annually without impacting service levels.",
+        "mask": {
+          "child": 3,
+          "path": "M-33,149.15c0,0,47.52-64.68,100.98-92.4S216.49,7.9,295.7,34.96s85.8,77.22,87.12,148.51s0,154.45-69.3,195.37c-82.65,48.8-163.03,52.8-237.61-6.6c-64.99-51.76-31.46-189.49,40.26-239.59c48.18-33.66,112.21-24.42,149.17,19.8s39.6,94.38-15.84,135.31c-17.75,13.1-76.56,31.68-94.38,0.66c-32.38-56.37,30.93-113.27,67.98-60.72",
+          "viewBox": "0 0 400 462",
+          "minStroke": 1,
+          "maxStroke": 150,
+          "duration": 0.6
+        }
+      },
+      {
+        "photo": "/img/cat_586/member_2.jpg",
+        "name": "Andrei Volkov",
+        "role": "Operations Director, Asstra AT",
+        "quote": "We were losing roughly 3–4 hours per week per dispatcher to manual load matching. Ordix reduced that to under 30 minutes. That efficiency gain scaled across a team of 14 people, it's the equivalent of hiring two additional coordinators without the overhead.",
+        "mask": {
+          "child": 4,
+          "path": "M-61.38,174.23C-0.66,146.51,56.35,67.47,68.8,49.04c21.82-32.28-39.92,212.71-46.58,255.29c-4.83,30.91-18.61,80.2-15.37,77.15c3.24-3.04,25.97-49.7,46.86-92.25c20.89-42.55,53.92-134.12,74.95-178.77s29.56-69.2,31.2-66.78c1.64,2.42,5.06,6.51-5.47,65.69c-10.54,59.18-30.92,126.51-41.26,188.79c-20.25,72.26-12.3,81.36-11.5,82.66c1.35,2.15,40.98-95.43,41.6-96.89c29.61-69.7,24.98-57.85,55.49-129.13s44.62-105.57,49.81-114.4c1.63-2.77,20.64-33.24,19.71-20.25c-0.34,4.71-12.54,66.54-27.37,137.94c-14.83,71.41-33.94,155.46-33.94,155.46s-35.3,126.79-28.74,127.34c8.21,1.09,37.88-71.79,61.58-133.36c23.7-61.56,101.35-273.69,112.22-269.32c10.86,4.38-65.95,364.63-63.97,401.52c1.97,36.89,87.99-129.92,111.6-179.28",
+          "viewBox": "0 0 400 462",
+          "minStroke": 1,
+          "maxStroke": 170,
+          "duration": 0.6
+        }
+      },
+      {
+        "photo": "/img/cat_586/member_1.jpg",
+        "name": "Tomáš Brůžek",
+        "role": "Logistics Process Manager, LGSM",
+        "quote": "Our on-time delivery rate was sitting at 81%. Six months after implementing Ordix, it climbed to 94%. For our clients in the automotive sector, that margin is the difference between a renewed contract and a lost one.",
+        "mask": {
+          "child": 5,
+          "path": "M-33,149.15c0,0,47.52-64.68,100.98-92.4S216.49,7.9,295.7,34.96s85.8,77.22,87.12,148.51s0,154.45-69.3,195.37c-82.65,48.8-163.03,52.8-237.61-6.6c-64.99-51.76-31.46-189.49,40.26-239.59c48.18-33.66,112.21-24.42,149.17,19.8s39.6,94.38-15.84,135.31c-17.75,13.1-76.56,31.68-94.38,0.66c-32.38-56.37,30.93-113.27,67.98-60.72",
+          "viewBox": "0 0 400 462",
+          "minStroke": 1,
+          "maxStroke": 150,
+          "duration": 0.6
+        }
+      }
+    ]
+  },
+  "footer": {
+    "bg": {
+      "desktop": "M-57.13,629.83c187.47,12.44,600.84,24.41,931.3,2.74c252.57-16.56,485.46,5.05,449.45-83.59c-13.59-33.45-521.46-57.81-753.14-56.18c-191.44,1.34-589.4,29.38-591.17,45.22c-1.77,15.78,342.4,40.84,574.98,45.22c375.93,7.08,511.08-23.08,574.98-37c28.86-6.28,223.87-30.24,202.64-71.98c-16.8-33.02-204.62-70.15-692.58-106.15c-171.23-12.63-422.21-27.5-560.82-4.73C56.44,367,2.9,396.52,13.16,412.88c21.88,34.88,469.45,28.45,719.29,23.74c323.25-6.1,420.44-33.95,493.52-60.37c21.14-7.65,119.91-27.94,101.7-65.69c-34.87-72.29-463.53-119.3-809.83-97.29c-233.92,14.87-518.61,43.21-502.7,62.98c10.98,13.66,197.66,28.78,652.52,30.19c273.33,0.85,383.73-0.68,506.14-28.78c35.92-8.24,166.02-38.1,161.97-75.36c-7.28-66.94-444.6-132.17-826.02-123.32C282.06,84.26,4.16,96.62,8.21,144.57c8.1,60.29,500.23,22.2,635.16,22.1c408.55-0.3,502.27-47.46,538.54-57.55c46.45-12.92,131.27-43.78,118.32-61.58c-25.97-35.69-385.95-24.78-624.46-24.75c-195.46,0.02-458.66-2.97-691.31,8.91",
+      "portrait": "M-3.26,772.05c63.33,15.56,209.5,24.11,323.87,11.76c123.12-13.29,143.32-54.58,139.53-87.7c-8.21-71.75-119.04-79.27-258.54-82.38C82.59,611.08,7.02,637.96,10.09,665.55c4.88,43.9,114.44,47.57,193.21,48.25c106.37,0.91,159.04-26.07,182.97-40.28c49.25-29.23,60.52-79.37,53.35-131.55c-5.68-41.28-28.73-98.33-194.25-114.27c-59.8-5.76-153.8-8.2-207.71,19.53c-23.26,11.96-31.68,27.72-24.84,54.88c9.99,39.65,145.41,52.4,229.82,46.51c109.21-7.62,164.42-43.33,189.11-76.37c7.14-9.56,38.98-52.17,32.83-99.36c-11.78-90.38-145.33-121.91-273.59-121.63c-81.31,0.18-167.36,23.58-165.85,66.16c1.37,38.53,82.49,65.13,189.42,61.17c72.46-2.68,156.69-11.69,198.05-46.81c12.13-10.3,44.81-52.81,43.44-99.4c-2.46-83.69-116.28-147.49-267.79-149c-77.22-0.77-168.59,5.5-169.96,58.65c1.37,55.81,104.28,76.96,218.87,67.77c149.11-11.96,185.48-47.86,196.98-61.12c21.89-25.25,25.29-66.48,12.73-85.57c-31.46-47.83-89.24-53.03-179.53-51.48c-98.7,1.69-176.89,3.96-257.41,30.36"
+    },
+    "contacts": [
+      {
+        "href": "tel:+37126816446",
+        "label": "+371 26816446"
+      },
+      {
+        "href": "mailto:info@ordix.org",
+        "label": "info@ordix.org"
+      }
+    ],
+    "company": {
+      "name": "SIA ARC Transport",
+      "rows": [
+        [
+          "Reg.No.:",
+          "40103235869"
+        ],
+        [
+          "VAT no.:",
+          "LV40103235869"
+        ],
+        [
+          "Legal address:",
+          "Skultes 15, Skulte, Latvija"
+        ],
+        null,
+        [
+          "Bank name:",
+          "AS Luminor"
+        ],
+        [
+          "SWIFT code:",
+          "RIKOLV2X"
+        ],
+        [
+          "Bank account:",
+          "LV11RIKO0000084469641 (EUR)"
+        ]
+      ]
+    },
+    "social": [
+      {
+        "href": "https://www.facebook.com/",
+        "label": "Facebook"
+      },
+      {
+        "href": "https://www.instagram.com/",
+        "label": "Instagram"
+      }
+    ],
+    "copyright": "© 2026 Ordix",
+    "madeBy": {
+      "href": "https://vahrushev.com",
+      "label": "Vahrushev Branding & Design"
+    }
+  }
+}
